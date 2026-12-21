@@ -1,0 +1,824 @@
+[
+{
+"id": "PeakBounds | gauss15 apex 0 | 3",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0,
+14
+]
+}
+},
+{
+"id": "PeakBounds | gauss15 apex 14 | 5",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+14,
+14
+]
+},
+"rebuilt": {
+"ok": [
+0,
+14
+]
+}
+},
+{
+"id": "PeakBounds | gauss9 edge apex 8 | 34",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+8,
+8
+]
+},
+"rebuilt": {
+"ok": [
+0,
+8
+]
+}
+},
+{
+"id": "PeakBounds | gauss30 two apex 0 | 61",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0,
+29
+]
+}
+},
+{
+"id": "PeakBounds | gauss30 two apex 29 | 63",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+29,
+29
+]
+},
+"rebuilt": {
+"ok": [
+0,
+29
+]
+}
+},
+{
+"id": "PeakBounds | spike apex 0 | 90",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0,
+12
+]
+}
+},
+{
+"id": "PeakBounds | spike apex 12 | 92",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+12,
+12
+]
+},
+"rebuilt": {
+"ok": [
+0,
+12
+]
+}
+},
+{
+"id": "PeakBounds | nine apex 8 | 289",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+8,
+8
+]
+},
+"rebuilt": {
+"ok": [
+0,
+8
+]
+}
+},
+{
+"id": "PeakBounds | ten apex 0 | 316",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0,
+9
+]
+}
+},
+{
+"id": "PeakBounds | ten apex 9 | 318",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9,
+9
+]
+},
+"rebuilt": {
+"ok": [
+0,
+9
+]
+}
+},
+{
+"id": "PeakBounds | negatives apex 0 | 345",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0,
+9
+]
+}
+},
+{
+"id": "PeakBounds | with NaN apex 9 | 376",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9,
+9
+]
+},
+"rebuilt": {
+"ok": [
+0,
+9
+]
+}
+},
+{
+"id": "PeakBounds | plateau apex 10 | 434",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+10,
+10
+]
+},
+"rebuilt": {
+"ok": [
+0,
+10
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n9 k3 0..8 ahw0 | 783",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4005.0629895,
+3114.7759269999997,
+3827.5944879999997
+]
+},
+"rebuilt": {
+"ok": [
+4005.0629895,
+3114.7759269999997,
+3118.8437638416253
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n9 k3 1..7 ahw0 | 786",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+2798.5535425,
+2251.9569669999996,
+3167.6331699999996
+]
+},
+"rebuilt": {
+"ok": [
+2798.5535425,
+2251.9569669999996,
+2484.583692859499
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n9 k3 3..6 ahw0 | 789",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+569.2871765000001,
+420.9022944999999,
+1895.8939575
+]
+},
+"rebuilt": {
+"ok": [
+569.2871765000001,
+420.9022944999999,
+1312.6955994839357
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n9 k6 0..8 ahw0 | 954",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4201.8905305,
+2617.349239,
+692.266202,
+1775.1422685,
+4148.566865,
+1421.3618045
+]
+},
+"rebuilt": {
+"ok": [
+4201.8905305,
+2617.349239,
+545.5187252727915,
+1775.1422685,
+4148.566865,
+1421.3618045
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n9 k6 1..7 ahw0 | 957",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+2849.3562175,
+1866.551538,
+585.0945549999999,
+1125.5358885,
+2828.9750575,
+962.7936829999999
+]
+},
+"rebuilt": {
+"ok": [
+2849.3562175,
+1866.551538,
+449.18321526614193,
+1125.5358885,
+2828.9750575,
+962.7936829999999
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n9 k6 3..6 ahw0 | 960",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+864.6608875000002,
+555.3381039999999,
+241.09462600000003,
+381.0636155,
+883.1541604999999,
+307.7228640000001
+]
+},
+"rebuilt": {
+"ok": [
+864.6608875000002,
+555.3381039999999,
+220.4606054893919,
+381.0636155,
+883.1541604999999,
+307.7228640000001
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n15 k3 0..14 ahw0 | 1239",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+2301.1891305,
+1890.5286768438698,
+1665.5683923180632
+]
+},
+"rebuilt": {
+"ok": [
+2301.1891305,
+1890.5286768438698,
+1449.3736192963615
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n15 k3 1..13 ahw0 | 1242",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+2265.705197500001,
+1906.5629419335085,
+1628.1056626590316
+]
+},
+"rebuilt": {
+"ok": [
+2265.705197500001,
+1906.5629419335085,
+1412.9576409990173
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n15 k3 5..10 ahw0 | 1245",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1792.2728035000002,
+1473.607323,
+1441.3933264999998
+]
+},
+"rebuilt": {
+"ok": [
+1792.2728035000002,
+1473.607323,
+1235.5447321784332
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n15 k6 0..14 ahw0 | 1410",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+2997.0322272500007,
+4630.0924685,
+6188.879701,
+2405.577882,
+1563.767979426609,
+982.2978502155814
+]
+},
+"rebuilt": {
+"ok": [
+2997.0322272500007,
+4630.0924685,
+5209.262971890835,
+2405.577882,
+1563.767979426609,
+982.2978502155814
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n15 k6 1..13 ahw0 | 1413",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+2873.50929575,
+4372.611585500001,
+5913.6594795,
+2266.5013005,
+1434.3331326507118,
+910.6390228123626
+]
+},
+"rebuilt": {
+"ok": [
+2873.50929575,
+4372.611585500001,
+4942.347087037686,
+2266.5013005,
+1434.3331326507118,
+910.6390228123626
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | coelute n30 k2 10..20 ahw1 | 1531",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+28.708449249999997,
+28.3537925631855
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+28.3537925631855
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | coelute n30 k2 10..20 ahw2 | 1532",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+28.708449249999997,
+28.3537925631855
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+28.3537925631855
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | interfered n30 k3 0..29 ahw0 | 1638",
+"fn": "InterferenceCorrectedAreas",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+3217.4698863461417,
+1674.9260139907544,
+2718.7645872500007
+]
+},
+"rebuilt": {
+"ok": [
+3217.4698863461417,
+1674.5820408283348,
+2718.7645872500007
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | interfered n30 k3 1..28 ahw0 | 1641",
+"fn": "InterferenceCorrectedAreas",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+3227.961943500001,
+1693.7585757877118,
+2641.874351568142
+]
+},
+"rebuilt": {
+"ok": [
+3227.961943500001,
+1693.3874299584397,
+2641.874351568142
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n30 k3 0..29 ahw0 | 1695",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+3211.3275114808466,
+1663.2026612500006,
+4310.221529768084
+]
+},
+"rebuilt": {
+"ok": [
+3211.3275114808466,
+1663.2026612500006,
+3696.4901470785235
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n30 k3 1..28 ahw0 | 1698",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+3207.5253114757415,
+1701.4814927500001,
+4244.5761052680855
+]
+},
+"rebuilt": {
+"ok": [
+3207.5253114757415,
+1701.4814927500001,
+3630.844886899139
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n30 k3 10..20 ahw0 | 1701",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1672.2114104477746,
+882.23614925,
+2233.7766030000003
+]
+},
+"rebuilt": {
+"ok": [
+1672.2114104477746,
+882.23614925,
+2071.0193547686176
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n30 k6 0..29 ahw0 | 1866",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+3310.010624,
+2136.021652472744,
+3057.0225804999995,
+3085.4158590539023,
+4188.076614938159,
+2416.5177668497217
+]
+},
+"rebuilt": {
+"ok": [
+3310.010624,
+2136.021652472744,
+2579.3441455913858,
+3085.4158590539023,
+4188.076614938159,
+2416.5177668497217
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n30 k6 1..28 ahw0 | 1869",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+3308.382192,
+2134.2300841091937,
+3056.4125494999994,
+3046.1012382122585,
+4186.631435098988,
+2415.78505900754
+]
+},
+"rebuilt": {
+"ok": [
+3308.382192,
+2134.2300841091937,
+2578.7341332288834,
+3046.1012382122585,
+4186.631435098988,
+2415.78505900754
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | spike-at-apex n30 k6 10..20 ahw0 | 1872",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1979.9844755000001,
+1268.9344615905582,
+2261.5272165,
+1841.7269594999998,
+2501.435545,
+1430.8077729092038
+]
+},
+"rebuilt": {
+"ok": [
+1979.9844755000001,
+1268.9344615905582,
+1898.0276560325522,
+1841.7269594999998,
+2501.435545,
+1430.8077729092038
+]
+}
+},
+{
+"id": "BestFragment | no traces 0..-1 | 2052",
+"fn": "BestFragment",
+"grade": "refuses: other kind",
+"original": {
+"error": "ArgumentException",
+"message": "There are no fragment traces. (Parameter 'traces')"
+},
+"rebuilt": {
+"error": "OutOfRange",
+"message": "OutOfRange The scan range is not within the traces."
+}
+},
+{
+"id": "BestFragment | no traces 1..-2 | 2055",
+"fn": "BestFragment",
+"grade": "refuses: other kind",
+"original": {
+"error": "ArgumentException",
+"message": "There are no fragment traces. (Parameter 'traces')"
+},
+"rebuilt": {
+"error": "OutOfRange",
+"message": "OutOfRange The scan range is not within the traces."
+}
+},
+{
+"id": "BestFragment | no traces 0..0 | 2058",
+"fn": "BestFragment",
+"grade": "refuses: other kind",
+"original": {
+"error": "ArgumentException",
+"message": "There are no fragment traces. (Parameter 'traces')"
+},
+"rebuilt": {
+"error": "OutOfRange",
+"message": "OutOfRange The scan range is not within the traces."
+}
+},
+{
+"id": "BestFragment | no traces -1..0 | 2061",
+"fn": "BestFragment",
+"grade": "refuses: other kind",
+"original": {
+"error": "ArgumentException",
+"message": "There are no fragment traces. (Parameter 'traces')"
+},
+"rebuilt": {
+"error": "OutOfRange",
+"message": "OutOfRange The scan range is not within the traces."
+}
+},
+{
+"id": "BestFragment | no traces 0..0 | 2064",
+"fn": "BestFragment",
+"grade": "refuses: other kind",
+"original": {
+"error": "ArgumentException",
+"message": "There are no fragment traces. (Parameter 'traces')"
+},
+"rebuilt": {
+"error": "OutOfRange",
+"message": "OutOfRange The scan range is not within the traces."
+}
+},
+{
+"id": "BestFragment | no traces -1..-1 | 2067",
+"fn": "BestFragment",
+"grade": "refuses: other kind",
+"original": {
+"error": "ArgumentException",
+"message": "There are no fragment traces. (Parameter 'traces')"
+},
+"rebuilt": {
+"error": "OutOfRange",
+"message": "OutOfRange The scan range is not within the traces."
+}
+},
+{
+"id": "BestFragment | no traces 3..3 | 2070",
+"fn": "BestFragment",
+"grade": "refuses: other kind",
+"original": {
+"error": "ArgumentException",
+"message": "There are no fragment traces. (Parameter 'traces')"
+},
+"rebuilt": {
+"error": "OutOfRange",
+"message": "OutOfRange The scan range is not within the traces."
+}
+},
+{
+"id": "BestFragment | edge apex end 0..11 | 2223",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 1
+}
+},
+{
+"id": "FindApex | plateau hw3 | 2545",
+"fn": "FindApex",
+"grade": "DIFF: other value",
+"original": {
+"ok": 4
+},
+"rebuilt": {
+"ok": 3
+}
+},
+{
+"id": "FindApexes | plateau hw3 max1 | 2546",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4
+]
+},
+"rebuilt": {
+"ok": [
+3
+]
+}
+},
+{
+"id": "FindApexes | plateau hw3 max2 | 2547",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4
+]
+},
+"rebuilt": {
+"ok": [
+3
+]
+}
+},
+{
+"id": "FindApexes | plateau hw3 max4 | 2548",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4
+]
+},
+"rebuilt": {
+"ok": [
+3
+]
+}
+}
+]

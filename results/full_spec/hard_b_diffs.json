@@ -1,0 +1,10138 @@
+[
+{
+"id": "InterferenceCorrectedAreas | real n25 k4 r0 15..16 | 27",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+32841436.5013,
+618223.512933719,
+587886.0110247461,
+35469416.363699995
+]
+},
+"rebuilt": {
+"ok": [
+32841436.5013,
+175339.53050000034,
+30219.315750000067,
+35469416.363699995
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r0 f2 apex 0 | 45",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+5
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "BestFragment | real n25 k8 r0 3..4 | 54",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 1
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k8 r0 10..24 | 75",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+73868.64411576366,
+"NaN",
+"NaN",
+928205.8828896388,
+247553.41857561062,
+532952.143638502,
+1871012.6037786955,
+3900139.1614500005
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+247553.41857561062,
+532952.143638502,
+1871012.6037786955,
+3900139.1614500005
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k8 r0 f1 apex 13 | 89",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+12,
+13
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k8 r0 f1 apex 22 | 90",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+22,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k8 r0 f2 apex 15 | 99",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+14,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k12 r0 11..23 | 127",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+2.1003911506977255,
+0,
+1.3306345394736843,
+0.08962850895505985,
+1.7309587957367323,
+0,
+0,
+6.8006375,
+0,
+0,
+2.090584220140644
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+2.1003911506977255,
+0.0,
+1.3306345394736843,
+0.08962850895505985,
+1.7309587957367323,
+0.0,
+0.0,
+6.8006375,
+0.0,
+0.0,
+2.0401593105935794
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k12 r0 1..20 | 130",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+5.041421422568707,
+3.7907245957896913,
+4.717061417396887,
+"NaN",
+0,
+0.2606057405189856,
+"NaN",
+23.032642165992097,
+"NaN",
+5.117139342315273,
+6.758343465848556
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+5.041421422568707,
+3.7907245957896913,
+"NaN",
+"NaN",
+"NaN",
+0.2606057405189856,
+"NaN",
+23.032642165992097,
+"NaN",
+5.117139342315273,
+6.758343465848556
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r0 f0 apex 5 | 135",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5,
+5
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r0 f1 apex 2 | 143",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+2
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r0 f2 apex 11 | 151",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+11,
+13
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k24 r0 10..22 | 182",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+1110.375621741837,
+5550.674005083185,
+1427.118269630431,
+0,
+524.8253611070245,
+"NaN",
+"NaN",
+30909.497299999995,
+"NaN",
+827.0562012433697,
+128.72678544994096,
+"NaN",
+225.7826425245263,
+"NaN",
+444.8809945683047,
+4262.14971679049,
+"NaN",
+"NaN",
+80.46642486673096
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+1110.375621741837,
+5550.674005083185,
+1371.968246035157,
+0.0,
+524.8253611070245,
+"NaN",
+"NaN",
+20344.123861108434,
+"NaN",
+827.0562012433697,
+128.72678544994096,
+"NaN",
+225.7826425245263,
+"NaN",
+444.8809945683047,
+3840.304237388849,
+"NaN",
+"NaN",
+80.46642486673096
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k24 r0 f0 apex 0 | 186",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k24 r0 f1 apex 14 | 195",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+11,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k24 r0 f2 apex 1 | 201",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+11
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k24 r0 f2 apex 10 | 202",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+8,
+11
+]
+},
+"rebuilt": {
+"ok": [
+0,
+11
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k4 r0 6..22 | 232",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+7.917512239036705,
+0,
+3.8046625
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+7.917512239036705,
+"NaN",
+3.8046625
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k4 r0 41..52 | 233",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+10.91112161441475,
+13.616575000000001,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+10.91112161441475,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r0 f0 apex 2 | 238",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+2
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r0 f0 apex 3 | 239",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+3
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r0 f1 apex 1 | 246",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+1
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r0 f2 apex 4 | 254",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4,
+6
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r0 f2 apex 12 | 255",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+12
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k8 r0 17..37 | 286",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+"NaN",
+39870362.514100045,
+31953570.860049993,
+"NaN",
+22633730.942336656,
+"NaN",
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+39870362.514100045,
+31953570.860049993,
+"NaN",
+22479336.018589795,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k12 r0 27..50 | 335",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9614930.824000001,
+"NaN",
+"NaN",
+"NaN",
+12595671.969999999,
+11185705.59618092,
+2375197.3975122855,
+2608569.411942915,
+390287.45948892145,
+650360.115781357,
+3520700.4750999995,
+3237812.633700001
+]
+},
+"rebuilt": {
+"ok": [
+9605003.770940356,
+"NaN",
+"NaN",
+"NaN",
+12595671.969999999,
+11161826.950755447,
+2375197.3975122855,
+2608569.411942915,
+390287.45948892145,
+650360.115781357,
+3520700.4750999995,
+3237812.633700001
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k24 r0 29..44 | 389",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+81028.92649539221,
+0,
+0,
+581412.7109804663,
+"NaN",
+37160.2584220892,
+0,
+0,
+2574866.6214000005,
+0,
+3658.5164652665517,
+0,
+0,
+889017.178405883,
+0,
+0,
+139665.4956518093
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+"NaN",
+"NaN",
+0.0,
+0.0,
+0.0,
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+37160.2584220892,
+0.0,
+"NaN",
+2574866.6214000005,
+"NaN",
+3658.5164652665517,
+"NaN",
+0.0,
+"NaN",
+0.0,
+0.0,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k24 r0 15..37 | 390",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+7297.26745142441,
+0,
+1144634.2131228198,
+0,
+0,
+6374.815755362634,
+0,
+699811.3969066388,
+0,
+212650.72368749997,
+0,
+32018.6507412648
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r0 f0 apex 11 | 395",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+11,
+12
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r0 f1 apex 3 | 401",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+3
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r0 f2 apex 38 | 410",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+38
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k4 r0 19..133 | 439",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1082464006.5925403,
+456220174.202301,
+314080641.5292332,
+371700605.627325
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+456220174.202301,
+314080641.5292332,
+371700605.627325
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k4 r0 62..82 | 441",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+56956.4366407909,
+41437729.683044806,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r0 124..133 | 492",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9.125677670046722,
+21.820447380315546,
+2.012212275062634,
+5.626952409453716,
+0,
+6.591088480159805,
+10.262725,
+5.408251488226231
+]
+},
+"rebuilt": {
+"ok": [
+7.966238215123768,
+17.816315329311877,
+2.012212275062634,
+5.626952409453716,
+0.0,
+6.591088480159805,
+10.262725,
+5.408251488226231
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r0 58..116 | 493",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15.663028913267935,
+"NaN",
+"NaN",
+33.97051739184306,
+22.384547749096537,
+"NaN",
+13.986265727413524,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+15.663028913267935,
+"NaN",
+"NaN",
+33.97051739184306,
+22.384547749096537,
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r0 78..112 | 494",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1.07839152297367,
+5.3235462271553935,
+62.185637500000006,
+20.98930628562209,
+"NaN",
+14.144168490836343,
+70.48973667888488,
+2.129257002581309
+]
+},
+"rebuilt": {
+"ok": [
+1.07839152297367,
+5.3235462271553935,
+62.185637500000006,
+20.98930628562209,
+"NaN",
+14.144168490836343,
+61.092858739408804,
+2.129257002581309
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k12 r0 f2 apex 127 | 567",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+127
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r0 7..29 | 595",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0.00030732017280182984,
+0,
+0,
+0,
+10983.783707882978,
+65458.44824383776,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+"NaN",
+0,
+0,
+0,
+26209.17567816931
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r0 83..117 | 596",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+494417.571145116,
+50386.21890692182,
+0,
+211982.64581489205,
+195815.78122848185,
+9245030.723949999,
+188467.19163102197,
+1165654.1323449556,
+1737537.1740111038,
+0,
+395732.50624858716,
+711287.6382412813,
+0,
+0,
+728194.5279726089,
+0,
+267817.06087723735,
+1324764.7836156636,
+4299179.963824274,
+1600018.023356451,
+971755.077811351,
+0,
+1412737.0372617496
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+273281.573172749,
+48426.054819551005,
+0.0,
+211982.64581489205,
+195815.78122848185,
+9245030.723949999,
+161564.1477900166,
+1165654.1323449556,
+1657792.982486248,
+0.0,
+271225.8436810593,
+711287.6382412813,
+0.0,
+0.0,
+675443.755585564,
+0.0,
+267817.06087723735,
+864030.9229962084,
+3139426.0292996224,
+1545839.3945989665,
+971755.077811351,
+0.0,
+968812.9285379378
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r0 109..110 | 597",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+110845.81412154651,
+0,
+31533.98715,
+25638.360412500002,
+14975.026537500002,
+0,
+0,
+26869.3160625,
+24426.190425000004,
+218346.90540000002,
+0,
+19978.002939374892,
+0,
+0,
+23700.0421875,
+0,
+0,
+0,
+0,
+103192.41397499999,
+275840.8485828386,
+26250.38789817017,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+79931.50495000009,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+73478.58351253495,
+0.0,
+0.0,
+0.0,
+0.0,
+5490.136299999984,
+0.0,
+0.0,
+0.0,
+62558.49138183301,
+37363.69181682547,
+0.0,
+78398.52797272825,
+0.0,
+21224.796682604196,
+10289.67790000001,
+0.0,
+60191.88401735961
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r0 f0 apex 100 | 601",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+100,
+100
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r0 f0 apex 94 | 603",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+93,
+96
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r0 f1 apex 15 | 611",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+15
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r0 f2 apex 75 | 617",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+75,
+75
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r0 f2 apex 47 | 619",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+47,
+49
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r0 f0 apex 380 | 655",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+373,
+399
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r0 f2 apex 264 | 669",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+223,
+265
+]
+},
+"rebuilt": {
+"ok": [
+223,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r0 f2 apex 363 | 722",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+360,
+399
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k12 r0 82..261 | 753",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+7952.521468989557,
+2214.1778962897656,
+"NaN",
+4431.520396776821,
+73.75637815579768,
+0,
+2779.7208407080857,
+10732.897483893787,
+"NaN",
+1436.2584941784419,
+"NaN",
+7021.111416334306
+]
+},
+"rebuilt": {
+"ok": [
+7952.521468989557,
+2214.1778962897656,
+"NaN",
+4431.520396776821,
+73.75637815579768,
+0.0,
+2779.7208407080857,
+10300.717294535556,
+"NaN",
+1436.2584941784419,
+"NaN",
+7021.111416334306
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k12 r0 187..336 | 754",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+18631.003061859396,
+18917.806734991,
+18910.50691381583,
+19109.829962417905,
+18982.488599611865,
+8864.276562334877,
+17862.39958372367,
+21080.26388663341,
+14138.901681935638,
+19061.05943939624,
+19148.24060000001,
+19591.376236420765
+]
+},
+"rebuilt": {
+"ok": [
+18631.003061859396,
+18917.806734991,
+18910.50691381583,
+19109.829962417905,
+18982.488599611865,
+8864.276562334877,
+17862.39958372367,
+21080.26388663341,
+14138.901681935638,
+19061.05943939624,
+19148.24060000001,
+17232.79363877717
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r0 125..309 | 803",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+"NaN",
+0,
+0,
+714899.316371859,
+0,
+189989.36833071243,
+0,
+0,
+0,
+0,
+0,
+0,
+104087.98933776663,
+0,
+"NaN",
+0,
+"NaN",
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+0.0,
+0.0,
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r0 226..228 | 804",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+13097.379638718972,
+12818.773198951993,
+81745.013436409,
+0,
+0,
+0,
+0,
+0,
+50936.66568739715,
+1759.8132753173093,
+9229.55475,
+62230.30967197484,
+0,
+0,
+6238.852966279129,
+0,
+72900.96451250001,
+0,
+31245.96065218485,
+108262.76080612213,
+0,
+0,
+63675.46615,
+14177.166887169984
+]
+},
+"rebuilt": {
+"ok": [
+13097.379638718972,
+12818.773198951993,
+81745.013436409,
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+50936.66568739715,
+1759.8132753173093,
+9229.55475,
+62230.30967197484,
+"NaN",
+0.0,
+6238.852966279129,
+"NaN",
+72900.9645125,
+"NaN",
+31245.96065218485,
+108262.76080612213,
+0.0,
+0.0,
+63675.46615,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r0 18..133 | 806",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+4815.135455425545,
+226119.1035307391,
+0,
+0,
+0,
+886939.1851750002,
+"NaN",
+0,
+14798.765419229047,
+0,
+"NaN",
+2061425.6934648927,
+0,
+"NaN",
+0,
+0,
+0,
+0,
+0,
+27553.697721573306,
+"NaN",
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+4815.135455425545,
+226119.1035307391,
+0.0,
+0.0,
+0.0,
+886939.1851750002,
+"NaN",
+0.0,
+14798.765419229047,
+0.0,
+"NaN",
+1610197.4402292226,
+0.0,
+"NaN",
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+27553.697721573306,
+"NaN",
+0.0,
+0.0
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k24 r0 f0 apex 259 | 810",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+259,
+259
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k24 r0 f1 apex 176 | 817",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+174,
+176
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k24 r0 f1 apex 265 | 818",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+265,
+265
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k24 r0 f2 apex 61 | 826",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+61,
+62
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k4 r1 12..22 | 856",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+515.8979747192145,
+2253.9017174580786,
+3721.8091125,
+3064.850156313887
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+2253.9017174580786,
+3721.8091125,
+3064.850156313887
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k4 r1 2..19 | 857",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+89.66214411423772,
+0,
+0,
+306.8073625
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r1 f0 apex 19 | 863",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+19,
+19
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r1 f2 apex 2 | 877",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+3
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k8 r1 f0 apex 1 | 913",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+3
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r1 f0 apex 14 | 967",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+12,
+16
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r1 f1 apex 0 | 973",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k24 r1 13..14 | 1013",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+2940.9691125,
+116.21883750000006,
+37892.08125,
+12220.77285,
+3871.523812499996,
+17730.3531375,
+11626.9948,
+8986.485699999996,
+0,
+9633.8365875,
+45481.168387499994,
+1198.7269875000002,
+18733.0034625,
+1948.5867499999995,
+0,
+0,
+438510.12315000035,
+1023.4464874999999,
+126.62112500000012,
+4979.8262875,
+7042.812999999998,
+10724.8007,
+10990.570049999998,
+8259.3393375
+]
+},
+"rebuilt": {
+"ok": [
+3921.29215,
+258.8114999999998,
+1.5785848414162729,
+16294.3638,
+10907.566299999999,
+23640.47085,
+0.0,
+14416.318449999997,
+0.0,
+12845.11545,
+60641.55785,
+2215.5085,
+24977.33795,
+16.546340969843186,
+0.0,
+0.0,
+1941528.5852499995,
+1591.2145000000005,
+294.06560000000013,
+6792.3786,
+50.24572389147943,
+0.0,
+18.298209581256742,
+11012.45245
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k24 r1 1..4 | 1014",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+3643.2480749999995,
+8166.26778873322,
+18834.480191487914,
+19069.36905,
+0,
+0,
+72415.7839875,
+54114.44097751533,
+0,
+0,
+139187.423175,
+10002.255263972209,
+15041.507414320695,
+0,
+0,
+5722.744089451281,
+4714.664865482894,
+217.71544611388083,
+13932.82845,
+19614.946320370833,
+13178.053349999998,
+6644.354967113672,
+5831.421068645997,
+61908.5074595342
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+8166.26778873322,
+18834.480191487914,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+5722.744089451281,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k24 r1 f1 apex 11 | 1025",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+11
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k24 r1 f1 apex 12 | 1026",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+12,
+16
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k24 r1 f2 apex 9 | 1033",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+15
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k24 r1 f2 apex 4 | 1034",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+5
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r1 f0 apex 4 | 1070",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+6
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r1 f1 apex 6 | 1079",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+7
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "BestFragment | real n60 k8 r1 12..13 | 1097",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 1
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k8 r1 20..21 | 1115",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15507.8689,
+201.7576284515103,
+0,
+0,
+2300.03685,
+0,
+34.84114999999974,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+2165.3195036237817,
+4075.9064625,
+"NaN",
+288.42329915132393,
+"NaN",
+324.15986389638556,
+264.90551250000004
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k8 r1 f0 apex 52 | 1123",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+51,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r1 f1 apex 37 | 1183",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+41
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r1 f2 apex 11 | 1190",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+11
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r1 f2 apex 13 | 1191",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+40
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k24 r1 15..34 | 1222",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+"NaN",
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+10.302547753036551,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+0.0,
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r1 f0 apex 45 | 1226",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+45,
+45
+]
+},
+"rebuilt": {
+"ok": [
+45,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r1 f0 apex 22 | 1227",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+22
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r1 f2 apex 26 | 1242",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+26,
+27
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r1 f0 apex 49 | 1277",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+49,
+49
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r1 f1 apex 56 | 1285",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+51,
+65
+]
+},
+"rebuilt": {
+"ok": [
+51,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r1 f2 apex 38 | 1294",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+37,
+39
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r1 f2 apex 119 | 1295",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+119,
+119
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r1 7..15 | 1324",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+3.6890487914082586,
+6.797037499999999,
+0,
+4.926485214982605,
+1.5370223037361972,
+12.242721220314628,
+6.009288723339888,
+0
+]
+},
+"rebuilt": {
+"ok": [
+3.6890487914082586,
+6.797037499999999,
+0.0,
+4.926485214982605,
+1.5370223037361972,
+11.02819308012841,
+6.009288723339888,
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r1 62..70 | 1325",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+3.782325,
+0,
+2.9337143647604327,
+0,
+0.9713999999999999
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+0.0,
+0.0,
+3.782325,
+0.0,
+2.0582957890344646,
+0.0,
+0.5556547896147834
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r1 65..103 | 1326",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+0,
+0,
+0,
+6.133212500000003,
+15.593882987364623
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+0.0,
+6.133212500000003,
+13.910577874128558
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k8 r1 f0 apex 43 | 1331",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+43
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k8 r1 f1 apex 35 | 1337",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+35,
+36
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k8 r1 f1 apex 148 | 1339",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+145,
+149
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k12 r1 72..128 | 1378",
+"fn": "InterferenceCorrectedAreas",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+103738.96756654161,
+76013.65976626573,
+261852.1248420024,
+66438.92306637815,
+446548.1192562436,
+55141.40208726986,
+194956.46569739396,
+72259.31531328133,
+40786.359937572925,
+303301.0277000452,
+55970.40433750001,
+30893.553423954396
+]
+},
+"rebuilt": {
+"ok": [
+103738.96756654161,
+76013.65976626573,
+261852.1248420024,
+66438.92306637815,
+446548.1192562436,
+55148.363702949384,
+194956.46569739396,
+72259.31531328133,
+40786.359937572925,
+303301.0277000452,
+55970.40433750001,
+30893.553423954396
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k12 r1 f0 apex 43 | 1381",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+42,
+47
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k12 r1 f1 apex 137 | 1389",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+137,
+137
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k12 r1 f2 apex 131 | 1398",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+129,
+131
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r1 67..95 | 1427",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+5723.092484879262,
+"NaN",
+11999.660375533807,
+0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+8991.055017310071,
+3859169.749845565,
+264889.4673525313,
+124934.65792111079,
+"NaN",
+57913.13819952421,
+70170.80959235453,
+95873.12624049197,
+"NaN",
+"NaN",
+174063.88648865622,
+49466.10958782791,
+28999.006032350197,
+51828.30331456452,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+5723.092484879262,
+"NaN",
+11999.660375533807,
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+8991.055017310071,
+1786844.513698252,
+222230.21602224733,
+124934.65792111079,
+"NaN",
+57913.13819952421,
+70170.80959235453,
+95873.12624049197,
+"NaN",
+"NaN",
+174063.88648865622,
+49466.10958782791,
+28999.006032350197,
+51828.30331456452,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r1 23..128 | 1429",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1144586.1610453986,
+1139267.2147269172,
+479092.83025064756,
+1068604.9450478987,
+0,
+814231.8207555446,
+1201750.0915566864,
+1304045.4164,
+0,
+1076780.574304272,
+1220573.6223954887,
+0,
+1242020.9209478304,
+1292292.455036168,
+897402.4314272805,
+962861.1152928916,
+1329760.083348427,
+1097380.5499569662,
+843083.8917571411,
+815014.542548568,
+1010634.7745044655,
+1274820.6013897804,
+1155008.2814226358,
+1135348.266766971
+]
+},
+"rebuilt": {
+"ok": [
+1144586.1610453986,
+1139267.2147269172,
+479092.83025064756,
+1068604.9450478987,
+0.0,
+814231.8207555446,
+1201750.0915566864,
+1304045.4164,
+0.0,
+993524.5190562448,
+1220573.6223954887,
+0.0,
+1242020.9209478304,
+1292292.455036168,
+897402.4314272805,
+962861.1152928916,
+1246861.5688704262,
+1097380.5499569662,
+843083.8917571411,
+815014.542548568,
+1010634.7745044655,
+1268503.0412300308,
+1079061.2619259118,
+1135348.266766971
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r1 f1 apex 40 | 1441",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+27,
+47
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r1 f2 apex 27 | 1450",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+27,
+35
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k4 r1 161..332 | 1480",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+500217.24566250003,
+16705.86282815407,
+208274.51064511974,
+0
+]
+},
+"rebuilt": {
+"ok": [
+500217.24566250003,
+16705.86282815407,
+190080.05945485097,
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k4 r1 199..252 | 1482",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+186772.49719999998,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+186772.49719999998,
+0.0,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r1 f2 apex 173 | 1502",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+173,
+177
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r1 f2 apex 158 | 1503",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+155,
+158
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k8 r1 288..292 | 1533",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+100589.5863,
+0,
+14636.680438449166,
+11675.033559128831,
+0,
+17429.854066624433,
+48757.57059240615,
+4504.010443599564
+]
+},
+"rebuilt": {
+"ok": [
+100589.5863,
+0.0,
+14636.680438449166,
+10125.000521544882,
+0.0,
+15709.545063492395,
+48757.57059240615,
+4504.010443599564
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k8 r1 22..84 | 1534",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+241672.58681250006,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+"NaN",
+241672.58681250006,
+0.0,
+"NaN",
+0.0,
+0.0,
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r1 f1 apex 118 | 1547",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+118,
+118
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r1 f2 apex 262 | 1554",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+259,
+265
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r1 f2 apex 79 | 1555",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+79,
+83
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k12 r1 240..297 | 1584",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+0,
+0,
+162.71624031788411,
+0,
+0,
+0,
+0,
+0,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+162.71624031788411,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k12 r1 100..310 | 1585",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5846.059005730312,
+0,
+12824.985400267551,
+8734.587882122485,
+0,
+0,
+4682.192213285162,
+763.4551918650653,
+9581.53821042707,
+43371.010047399315,
+10030.379234348839,
+21894.914287499985
+]
+},
+"rebuilt": {
+"ok": [
+5846.059005730312,
+0.0,
+12824.985400267551,
+7409.83757384354,
+0.0,
+0.0,
+4682.192213285162,
+763.4551918650653,
+9581.53821042707,
+40161.24113622713,
+10030.379234348839,
+21894.914287499985
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k12 r1 218..344 | 1586",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+807.011022223116,
+0,
+6269.466782947882,
+3709.8606019656177,
+0,
+0,
+1117.0859686159697,
+472.8606649631884,
+4853.3415015515375,
+1705.597999745481,
+1714.762575880904,
+5507.545787499999
+]
+},
+"rebuilt": {
+"ok": [
+807.011022223116,
+0.0,
+6269.466782947882,
+2172.5072496639964,
+0.0,
+0.0,
+1117.0859686159697,
+472.8606649631884,
+4853.3415015515375,
+1703.2355310416572,
+1714.762575880904,
+5507.545787499999
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k12 r1 f0 apex 317 | 1591",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+316,
+319
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k12 r1 f1 apex 61 | 1598",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+59,
+72
+]
+},
+"rebuilt": {
+"ok": [
+0,
+72
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k12 r1 f2 apex 259 | 1605",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+259,
+260
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r2 f0 apex 23 | 1693",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+23,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r2 f0 apex 5 | 1694",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+9
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r2 f2 apex 1 | 1709",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+2
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k8 r2 4..24 | 1739",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+1923171.3597931247,
+1337401.406582947,
+362221.5118999997,
+1063158.2055379068,
+2518338.9602854815
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+1923171.3597931247,
+1138680.085234275,
+362221.5118999997,
+760696.4341437423,
+1762105.4285219668
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k8 r2 3..13 | 1741",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+440458.9380499999,
+"NaN",
+"NaN",
+"NaN",
+281044.78064999986
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+432084.7224478022,
+"NaN",
+"NaN",
+"NaN",
+210621.63445475668
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r2 f0 apex 6 | 1798",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+6
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r2 f1 apex 16 | 1805",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+16
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r2 f2 apex 16 | 1813",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+16,
+16
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k24 r2 f0 apex 10 | 1850",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9,
+16
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r2 f1 apex 27 | 1910",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+46
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k8 r2 46..52 | 1947",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+138066.3259272707,
+0,
+15195.64155,
+2194.959294200471,
+0,
+0,
+8205857.077782164
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+8205857.077782164
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k8 r2 31..52 | 1948",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+119489.66558036134,
+17421384.10429846,
+45477.70459563626,
+72476.99624720156,
+0,
+57119.81968750001,
+0,
+88252.54401540293
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+17421384.10429846,
+45477.70459563626,
+"NaN",
+0.0,
+57119.81968750001,
+0.0,
+88252.54401540293
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k8 r2 f0 apex 26 | 1954",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+26,
+27
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k8 r2 f0 apex 21 | 1955",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+20,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k12 r2 11..28 | 2000",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+59.92219630143419,
+392.2028626987256,
+150.81097636893585,
+101.59378638190303,
+"NaN",
+63.62239692675431,
+111.85013200779287,
+279.85451671214537,
+0.6603356667235829,
+38.76653876984804,
+51.13858750000001,
+29.399774282942705
+]
+},
+"rebuilt": {
+"ok": [
+58.11537321626075,
+392.2028626987256,
+150.81097636893585,
+101.59378638190303,
+"NaN",
+63.62239692675431,
+106.87828594596496,
+279.85451671214537,
+0.6603356667235829,
+37.76711500195037,
+51.13858750000001,
+29.399774282942705
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k12 r2 32..57 | 2001",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5.568317926681885,
+0,
+6.426559553113035,
+0,
+0,
+0,
+63.89535000000001,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r2 f1 apex 12 | 2014",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+12,
+29
+]
+},
+"rebuilt": {
+"ok": [
+0,
+29
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k24 r2 10..58 | 2052",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1406.6622000000002,
+1265.6913063514885,
+757.5685442656974,
+1350.7263069751364,
+1357.8177000000003,
+0,
+1374.9832152744086,
+9152.489316760202,
+1029.0566706014151,
+1391.4215,
+1452.1544207193413,
+1428.46715,
+1374.8265498804885,
+1367.8648970235874,
+1262.3408628448885,
+685.4751339833248,
+1261.5999511799364,
+1111.7354160634727,
+1345.546,
+1414.1145115394063,
+988.0200083127924,
+1375.1053999999997,
+1345.145509135624,
+1368.6833130569737
+]
+},
+"rebuilt": {
+"ok": [
+1406.6622000000002,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+1391.4215,
+"NaN",
+1428.46715,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+1375.1053999999997,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r2 f1 apex 53 | 2065",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r2 f2 apex 38 | 2074",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+30,
+40
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k4 r2 82..103 | 2102",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+40.357375
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+0.0,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k4 r2 84..109 | 2104",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+0.0,
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r2 f0 apex 62 | 2109",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+55,
+66
+]
+},
+"rebuilt": {
+"ok": [
+0,
+66
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r2 f0 apex 31 | 2110",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+27,
+149
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r2 f2 apex 40 | 2124",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+31,
+56
+]
+},
+"rebuilt": {
+"ok": [
+0,
+56
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r2 55..87 | 2156",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+61.78521989228632,
+0,
+54.448925,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+54.448925,
+0.0,
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r2 10..105 | 2157",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+150.42907034591923,
+0,
+161.3282749999999,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+161.3282749999999,
+"NaN",
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k12 r2 67..69 | 2206",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+264.43797863904206,
+19.91605000000004,
+"NaN",
+"NaN",
+793.2965499999998,
+"NaN",
+266.8019725864916,
+8.653250000000071,
+"NaN",
+192.20276392734422,
+709.2013499999998,
+719.8531499999999
+]
+},
+"rebuilt": {
+"ok": [
+264.43797863904206,
+19.91605000000004,
+"NaN",
+"NaN",
+793.2965499999998,
+"NaN",
+266.8019725864916,
+8.653250000000071,
+"NaN",
+192.20276392734422,
+702.6321895669571,
+648.6407824213018
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r2 7..87 | 2258",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5728.512575,
+108.91923865084141,
+0,
+0,
+0,
+92.19997199044286,
+258.78101250302814,
+0,
+0,
+0,
+0,
+"NaN",
+0,
+0,
+0,
+0,
+6826.13858584821,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+5728.512575,
+"NaN",
+0.0,
+0.0,
+0.0,
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+6826.13858584821,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+"NaN",
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r2 42..103 | 2261",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+866.503626072203,
+59.17286570705845,
+87.92935039777583,
+892.7980749999999,
+154.41978443037334,
+742.6551015194451,
+55.30323605723791,
+0,
+795.9942102063251,
+2424.6439905501848,
+0,
+129.907836882383,
+155.17737168031633,
+225.8840191887994,
+0,
+0,
+3119.38624713763,
+0,
+0,
+0,
+0,
+0,
+511.47029439431344,
+759.3829531749749
+]
+},
+"rebuilt": {
+"ok": [
+866.503626072203,
+59.17286570705845,
+87.92935039777583,
+892.7980749999999,
+154.41978443037334,
+742.6551015194451,
+55.30323605723791,
+0.0,
+795.9942102063251,
+2424.6439905501848,
+0.0,
+129.907836882383,
+155.17737168031633,
+225.8840191887994,
+0.0,
+0.0,
+3119.38624713763,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+444.5079519796901,
+759.3829531749749
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r2 f0 apex 53 | 2266",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+53,
+53
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r2 f1 apex 44 | 2273",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+44,
+44
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r2 f2 apex 40 | 2280",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+40,
+41
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r2 f1 apex 81 | 2324",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+81,
+82
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r2 f1 apex 269 | 2326",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+267,
+269
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r2 f2 apex 396 | 2334",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+394,
+396
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k8 r2 149..334 | 2365",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5232189.7636624975,
+0,
+0,
+0,
+187622.0662113869,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+0.0,
+"NaN",
+187622.0662113869,
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r2 f1 apex 90 | 2376",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+88,
+91
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r2 f2 apex 201 | 2385",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+196,
+202
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r2 f2 apex 310 | 2386",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+309,
+312
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "BestFragment | real n400 k12 r2 372..373 | 2396",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 2
+},
+"rebuilt": {
+"ok": 7
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k12 r2 253..265 | 2415",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+19594.616663277597,
+0,
+0,
+72046.12213749999,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+72046.12213749999,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k12 r2 85..158 | 2417",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+67299.3518706842,
+0,
+0,
+0,
+224776.97665000003,
+53957.790922581094,
+0,
+0,
+104419.74358542095,
+91048.32261504976,
+7839.466738773967,
+3622.8578238337864
+]
+},
+"rebuilt": {
+"ok": [
+36157.59377737874,
+"NaN",
+"NaN",
+0.0,
+224776.97665000003,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k12 r2 f0 apex 364 | 2421",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+364,
+365
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k12 r2 f0 apex 265 | 2422",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+265,
+266
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k12 r2 f2 apex 314 | 2437",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+314,
+314
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k12 r2 f2 apex 43 | 2438",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+42,
+47
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r2 142..364 | 2466",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+0,
+0,
+0,
+126309673.47948745,
+0,
+0,
+126647333.66646995,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+72045068.21934238,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+126309673.47948745,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r2 15..391 | 2467",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+"NaN",
+276887196.5831114,
+"NaN",
+"NaN",
+74280477.15398997,
+"NaN",
+162839329.57703143,
+304737508.349405,
+"NaN",
+"NaN",
+"NaN",
+823120026.3199478,
+"NaN",
+"NaN",
+59914606.468212634,
+"NaN",
+498628082.58883476,
+"NaN",
+996332662.224608,
+387330718.2536944,
+"NaN",
+399490839.7612927,
+334169642.6774146
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+257976637.47262773,
+"NaN",
+"NaN",
+74280477.15398997,
+"NaN",
+155610596.5721874,
+263103109.0316039,
+"NaN",
+"NaN",
+"NaN",
+760858368.0878797,
+"NaN",
+"NaN",
+49745031.09860443,
+"NaN",
+465113282.0810119,
+"NaN",
+994616608.844791,
+336740970.44298416,
+"NaN",
+340242218.84326774,
+334169642.6774146
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r2 264..346 | 2469",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+123229314.31639375,
+0,
+0,
+0,
+0,
+12079566.350886555,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+123229314.31639375,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+12079566.350886555,
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k24 r2 f0 apex 225 | 2473",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+225,
+226
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k24 r2 f1 apex 328 | 2480",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+328,
+328
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k24 r2 f2 apex 271 | 2490",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+270,
+271
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r3 f0 apex 10 | 2525",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+10,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r3 f1 apex 7 | 2534",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+7,
+14
+]
+},
+"rebuilt": {
+"ok": [
+0,
+14
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r3 f2 apex 22 | 2542",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+22,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k8 r3 7..12 | 2571",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+142518.96843498287,
+0,
+55715.51707239393,
+39787.979762733536,
+268289.6274842614,
+756038.0362874998,
+40283936.81635766,
+20874.9307
+]
+},
+"rebuilt": {
+"ok": [
+142518.96843498287,
+0.0,
+55523.90868106061,
+39787.979762733536,
+268289.6274842614,
+756038.0362874998,
+40283936.81635766,
+20874.9307
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k8 r3 f1 apex 12 | 2585",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+10,
+12
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k8 r3 f2 apex 5 | 2594",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+6
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r3 f0 apex 17 | 2628",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+17,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r3 f0 apex 7 | 2630",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+7,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r3 f2 apex 16 | 2644",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+16,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r3 f2 apex 23 | 2646",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+23,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k24 r3 6..11 | 2675",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+6.888149999999997,
+"NaN",
+"NaN",
+3.077488074568218,
+7.062355711576871,
+0,
+14.605299999999996,
+"NaN",
+0,
+"NaN",
+"NaN",
+"NaN",
+1.0270906626630627,
+"NaN",
+"NaN",
+0,
+"NaN",
+"NaN",
+"NaN",
+167.45884427235362,
+"NaN",
+0,
+"NaN",
+0
+]
+},
+"rebuilt": {
+"ok": [
+6.888149999999997,
+"NaN",
+"NaN",
+3.077488074568218,
+7.062355711576871,
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+1.0270906626630627,
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+167.45884427235362,
+"NaN",
+"NaN",
+"NaN",
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k4 r3 16..33 | 2726",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+485.95904999999993,
+41663.4357575272,
+55.36413036657371,
+68.08786094908189
+]
+},
+"rebuilt": {
+"ok": [
+485.95904999999993,
+41663.4357575272,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k4 r3 37..57 | 2727",
+"fn": "InterferenceCorrectedAreas",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+11141.490102737294,
+60452.02723914688,
+22158.96255,
+47897.31042836701
+]
+},
+"rebuilt": {
+"ok": [
+11141.490102737294,
+60420.66348905514,
+22158.96255,
+47897.31042836701
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k4 r3 3..47 | 2728",
+"fn": "InterferenceCorrectedAreas",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+627.6757100911516,
+1806.876951374312,
+2436.0485375,
+3286.0714922899683
+]
+},
+"rebuilt": {
+"ok": [
+627.6757100911516,
+1806.876951374312,
+2436.0485375,
+3283.6242523530927
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r3 f0 apex 34 | 2732",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+37
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r3 f2 apex 14 | 2750",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+8,
+15
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "BestFragment | real n60 k8 r3 49..50 | 2763",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 3
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k8 r3 16..23 | 2779",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+193094.61860625,
+211921.1943622666,
+98723.82691527791,
+442800.0082759914,
+7067.37080721875,
+0,
+389618.0305330035,
+76364.79882711892
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+7067.37080721875,
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k8 r3 4..16 | 2781",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+6246219.02236382,
+9193987.345562503,
+3431158.919568152,
+25064113.081343025,
+4608792.216886819,
+9032566.660737311,
+15288951.43112662,
+3522700.8846006766
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k8 r3 f1 apex 12 | 2793",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+12,
+12
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k8 r3 f1 apex 54 | 2794",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+54,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k8 r3 f2 apex 36 | 2801",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+35,
+37
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k12 r3 11..17 | 2831",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+374634.754075,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r3 f0 apex 46 | 2838",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+46,
+46
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r3 f1 apex 8 | 2844",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+8
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r3 f2 apex 31 | 2854",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+31,
+31
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k24 r3 5..47 | 2884",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+3318651.327632553,
+"NaN",
+"NaN",
+4961164.04964622,
+0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0,
+2841119.6366804005,
+0,
+"NaN",
+"NaN",
+"NaN",
+950818.3507416411,
+"NaN",
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+4961164.04964622,
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+950818.3507416411,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r3 f0 apex 52 | 2890",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+41,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r3 f0 apex 110 | 2942",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+110,
+111
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r3 f2 apex 4 | 2958",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+5
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r3 45..90 | 2988",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+11.925906015783543,
+0,
+3.772807877395716,
+16.535475,
+2.9405157795941386,
+0,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+2.9405157795941386,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k8 r3 f1 apex 23 | 3002",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+23,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k8 r3 f2 apex 49 | 3010",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+49
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r3 65..131 | 3090",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+31269.334249999967,
+"NaN",
+"NaN",
+"NaN",
+618814.0167337953,
+"NaN",
+29571.1785790287,
+163956.8155212042,
+"NaN",
+419596.9308924328,
+43893.64904999999,
+"NaN",
+"NaN",
+72678.60416389264,
+701463.2910590187,
+2300.7059520335933,
+59068.60895000007,
+41201.31689999997,
+5350.510372366112,
+"NaN",
+"NaN",
+71682.69305,
+164038.57487369463,
+324981.2654642
+]
+},
+"rebuilt": {
+"ok": [
+31269.334249999967,
+"NaN",
+"NaN",
+"NaN",
+618814.0167337953,
+"NaN",
+29571.1785790287,
+163956.8155212042,
+"NaN",
+419596.9308924328,
+43893.64904999999,
+"NaN",
+"NaN",
+72678.60416389264,
+695938.8966595621,
+2300.7059520335933,
+59068.60895000007,
+41201.31689999997,
+5350.510372366112,
+"NaN",
+"NaN",
+71682.69305,
+164038.57487369463,
+324981.2654642
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r3 f1 apex 7 | 3106",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5,
+70
+]
+},
+"rebuilt": {
+"ok": [
+0,
+70
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k4 r3 362..388 | 3144",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+3831484.282730434,
+0,
+3445841.2681500004
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r3 f2 apex 259 | 3165",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+254,
+262
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k8 r3 202..279 | 3194",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+0,
+0,
+0,
+0,
+0,
+11425380.314425,
+980614.1513873367
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+0.0,
+"NaN",
+"NaN",
+"NaN",
+11425380.314425,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k8 r3 150..280 | 3196",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+17129209.23566249,
+0,
+6340293.418564653,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+17129209.23566249,
+0.0,
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k8 r3 89..266 | 3197",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+53810135.11285002,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+"NaN",
+53810135.11285002,
+0.0,
+0.0,
+0.0,
+0.0,
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r3 f0 apex 160 | 3200",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+158,
+160
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r3 f0 apex 256 | 3201",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+257
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r3 f1 apex 251 | 3208",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+251,
+253
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r3 55..81 | 3299",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+3288714.6561499992,
+1927205.6059162165,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+685748.7739000004,
+3173584.287849999,
+1777014.7585780714,
+3774969.6257500015,
+3382567.6846,
+3846426.992121344,
+20451339.7553,
+"NaN",
+"NaN",
+395598.5812500012,
+"NaN",
+964409.8069000003,
+"NaN",
+541483.861649999,
+335024.7502000019,
+"NaN",
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+3288714.6561499992,
+1644151.9712659586,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+685748.7739000004,
+2844800.3956274395,
+1777014.7585780714,
+3774969.6257500015,
+3382567.6846,
+3846426.992121344,
+19110635.16689921,
+"NaN",
+"NaN",
+395598.5812500012,
+"NaN",
+964409.8069000003,
+"NaN",
+541483.861649999,
+335024.7502000019,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r3 94..282 | 3300",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+181953500.3225866,
+176497737.88888592,
+178850547.8353098,
+0,
+116111075.63801761,
+180803947.29270005,
+179451385.9399243,
+168239304.99355692,
+183241813.46187213,
+170568056.19958988,
+177365096.37221432,
+180583500.4176156,
+182630889.62194204,
+174236800.9795958,
+181607985.0070999,
+183376888.69978967,
+181247400.8866,
+173564158.41049713,
+180517914.51709452,
+0,
+181061722.8906501,
+181400525.3071288,
+61483935.93080567,
+180377351.97584152
+]
+},
+"rebuilt": {
+"ok": [
+181953500.3225866,
+175278702.15915352,
+178850547.8353098,
+0.0,
+116111075.63801761,
+180803947.29270005,
+179451385.9399243,
+168239304.99355692,
+183241813.46187213,
+170568056.19958988,
+177365096.37221432,
+180583500.4176156,
+182630889.62194204,
+172244320.95179853,
+181607985.0070999,
+183376888.69978967,
+181247400.8866,
+173564158.41049713,
+180517914.51709452,
+0.0,
+181061722.8906501,
+181400525.3071288,
+61483935.93080567,
+179932746.5254594
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r3 186..225 | 3301",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+333625.6282000006,
+"NaN",
+6269750.915499998,
+12746427.95125,
+1335801.5266007811,
+"NaN",
+2831899.7787672277,
+3859080.6091930107,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+5239883.929700004,
+3070808.13117682,
+"NaN",
+2490273.7488436615,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+590172.9815999988,
+15627478.83941222,
+3225087.281536656
+]
+},
+"rebuilt": {
+"ok": [
+333625.6282000006,
+"NaN",
+6269750.915499998,
+9949524.72241515,
+1203757.7594202764,
+"NaN",
+2831899.7787672277,
+3859080.6091930107,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+5239883.929700004,
+3070808.13117682,
+"NaN",
+2490273.7488436615,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+590172.9815999988,
+13668588.830423744,
+3225087.281536656
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r4 f2 apex 16 | 3372",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+16
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k8 r4 5..10 | 3404",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+548917.4358064558,
+0,
+"NaN",
+"NaN",
+"NaN",
+288869.2116533725,
+"NaN",
+6117431.914674999
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+276737.49096439726,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k8 r4 19..24 | 3405",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+101422.18265,
+0,
+85913.03222597092,
+0,
+1088778.2042056448,
+71092.00347754479,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+101422.18265,
+"NaN",
+85913.03222597092,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k8 r4 f0 apex 21 | 3409",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+18,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k8 r4 f2 apex 18 | 3424",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+18,
+21
+]
+},
+"rebuilt": {
+"ok": [
+0,
+21
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k12 r4 7..14 | 3453",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+2354.906331510568,
+0,
+1629.8758859547106,
+0,
+2316.883025,
+2000.862479420657,
+645.480299473058,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+0.0,
+1472.7193174735767,
+0.0,
+1410.5524871494117,
+0.0,
+2316.883025,
+706.9691760239716,
+450.26483053455684,
+0.0,
+0.0,
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k12 r4 8..24 | 3454",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+342.02835955290607,
+539.3517775369314,
+0,
+975.7009106760762,
+0,
+2275.1238125,
+0,
+0,
+"NaN",
+"NaN",
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+2275.1238125,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k12 r4 21..23 | 3456",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+273.505470036421,
+0,
+53.40323346699581,
+272.9299647803093,
+0,
+383.67339375,
+702.9936492075052,
+1784.8694145031566,
+0,
+122.84056257205245,
+83.68033421001802
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+273.505470036421,
+0.0,
+48.60563641676965,
+248.41070051595386,
+0.0,
+383.67339375,
+661.895837313292,
+1784.869414503157,
+0.0,
+122.84056257205245,
+76.1627271569538
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r4 f0 apex 5 | 3460",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5,
+6
+]
+},
+"rebuilt": {
+"ok": [
+0,
+6
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r4 f0 apex 13 | 3461",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+12,
+15
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r4 f1 apex 24 | 3467",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+22,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r4 f2 apex 13 | 3476",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+12,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k24 r4 4..17 | 3506",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+6698.706299999998,
+"NaN",
+3266.458999999999,
+"NaN",
+"NaN",
+"NaN",
+1245.2078941661748,
+17235.303560516008,
+"NaN",
+"NaN",
+1664.7601000000036,
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+6698.706299999998,
+"NaN",
+3266.458999999999,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+1664.7601000000036,
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k4 r4 18..26 | 3558",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+2921858.2166999998,
+96988.6298634486,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+2921858.2166999998,
+66074.62677508296,
+0.0
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r4 f0 apex 43 | 3563",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+39,
+45
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r4 f1 apex 34 | 3571",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+34,
+36
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r4 f2 apex 45 | 3578",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+45,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r4 f2 apex 30 | 3579",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+30,
+30
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "BestFragment | real n60 k8 r4 47..48 | 3592",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 5
+}
+},
+{
+"id": "PeakBounds | real n60 k8 r4 f0 apex 18 | 3614",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k8 r4 f2 apex 42 | 3630",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+36,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k12 r4 24..42 | 3660",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+74.58312824834947,
+637.3974897093024,
+5.140193719964994,
+64.60568384226072,
+0,
+197.39745727170504,
+0,
+"NaN",
+0,
+"NaN",
+89.01127999851997,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+53.23819332543455,
+357.08954315231495,
+5.140193719964994,
+32.07577368793791,
+0.0,
+149.2877545539635,
+0.0,
+"NaN",
+0.0,
+"NaN",
+89.01127999851997,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k12 r4 3..20 | 3661",
+"fn": "InterferenceCorrectedAreas",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+10875.544199999997,
+27818.390834719496,
+6357.97305041335,
+32750.52785387359,
+23585.466706955212,
+14672.979241563127,
+41709.35798960553,
+65280.532824802525,
+8838.755955141783,
+30496.0969303428,
+9229.023423918805,
+10755.054142621222
+]
+},
+"rebuilt": {
+"ok": [
+10875.544199999997,
+27818.390834719496,
+6357.97305041335,
+32750.52785387359,
+23585.466706955212,
+14672.979241563127,
+41709.35798960553,
+65280.532824802525,
+8844.332172910523,
+30496.0969303428,
+9229.023423918805,
+10755.054142621222
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k12 r4 34..52 | 3662",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+29.407645377341428,
+830.962656636231,
+84.65736160326169,
+0,
+0,
+416.37618749999996,
+0,
+669.5547117942976,
+0,
+0,
+0,
+27.772860310176284
+]
+},
+"rebuilt": {
+"ok": [
+29.407645377341428,
+830.962656636231,
+79.31511595978569,
+0.0,
+0.0,
+416.37618749999996,
+0.0,
+669.5547117942976,
+0.0,
+0.0,
+0.0,
+27.772860310176284
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r4 f1 apex 24 | 3673",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+22,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r4 f2 apex 24 | 3681",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+24,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k24 r4 0..21 | 3712",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+410252.63628485287,
+0,
+0,
+17455.955704310374,
+101363.26128209208,
+0,
+4722.391502943077,
+49953.17445819012,
+3835.3103212865417,
+2908.2389523765582,
+0,
+"NaN",
+0,
+75761.29242499999,
+0,
+0,
+524405.1437050824,
+0,
+457.06635830705073,
+11416.564832417178,
+0,
+2421208.8610572927,
+73862.72297316015,
+0
+]
+},
+"rebuilt": {
+"ok": [
+410252.63628485287,
+0.0,
+0.0,
+17455.955704310374,
+101363.26128209208,
+0.0,
+"NaN",
+49953.17445819012,
+3835.3103212865417,
+2908.2389523765582,
+0.0,
+"NaN",
+0.0,
+75761.29242499999,
+0.0,
+0.0,
+466465.280985125,
+0.0,
+457.06635830705073,
+11416.564832417178,
+0.0,
+1309781.7187085997,
+29525.68754477286,
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k4 r4 86..134 | 3763",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5302614.007881254,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+5302614.007881254,
+"NaN",
+0.0,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k4 r4 36..83 | 3765",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+11964520.259487502,
+10233448.19724548,
+13453943.379367394,
+21792278.061460413
+]
+},
+"rebuilt": {
+"ok": [
+11964520.259487502,
+10233448.19724548,
+13453943.379367394,
+16345659.657351058
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r4 f0 apex 15 | 3771",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15,
+48
+]
+},
+"rebuilt": {
+"ok": [
+0,
+48
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r4 f1 apex 99 | 3777",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+96,
+100
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r4 f1 apex 102 | 3778",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+102,
+102
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r4 12..101 | 3817",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+0,
+0,
+0,
+6820309.936925001,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k8 r4 53..72 | 3818",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+1201368.3576228141,
+4052.358794522461,
+1013194.7887124999,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+0.0,
+782309.7670317346,
+4052.358794522461,
+1013194.7887124999,
+0.0,
+0.0,
+0.0
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k8 r4 f0 apex 116 | 3822",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+116,
+116
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k8 r4 f1 apex 74 | 3829",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+74,
+74
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k8 r4 f1 apex 87 | 3831",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+87,
+87
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k8 r4 f2 apex 112 | 3837",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+110,
+112
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k12 r4 27..93 | 3867",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+80416.19099538361,
+99703.063425,
+0,
+0,
+34256.69545037192,
+377684.7420944763,
+0,
+40236.15141244246,
+0,
+37010.27024065196,
+61167.20762551258,
+23605.237418214077
+]
+},
+"rebuilt": {
+"ok": [
+80416.19099538361,
+99703.063425,
+0.0,
+0.0,
+34048.399771872566,
+377684.7420944763,
+0.0,
+40236.15141244246,
+0.0,
+37010.27024065196,
+61167.20762551258,
+23605.237418214077
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k12 r4 57..66 | 3869",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+10579.483438235828,
+8231.197434768066,
+57184.103487500004,
+0,
+127651.71392153496,
+0,
+2796.2285517355544,
+7227.527925475539,
+0,
+0,
+6536.1834554817
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+10579.483438235828,
+"NaN",
+57184.103487500004,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k12 r4 32..83 | 3870",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+522271.4761131449,
+80261.723075,
+48052.41445898024,
+0,
+0,
+446938.81767109927,
+20558.09782930915,
+24026.380144473624,
+0,
+52106.97595470056,
+24268.62872956539,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+20558.09782930915,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k12 r4 f0 apex 72 | 3873",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+72,
+73
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k12 r4 f0 apex 82 | 3874",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+79,
+82
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k12 r4 f2 apex 50 | 3889",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+50,
+50
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r4 79..138 | 3922",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+4834.245285537017,
+"NaN",
+12755.81489150123,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+41456.06288572099,
+"NaN",
+"NaN",
+0,
+77593.48804615973,
+"NaN",
+"NaN",
+43179.10384868099
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+4834.245285537017,
+"NaN",
+12755.81489150123,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+41456.06288572099,
+"NaN",
+"NaN",
+0.0,
+76849.24253773969,
+"NaN",
+"NaN",
+43179.10384868099
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r4 f0 apex 97 | 3925",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+102
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r4 f0 apex 379 | 3977",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+379,
+399
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r4 f2 apex 282 | 3994",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+251,
+282
+]
+},
+"rebuilt": {
+"ok": [
+251,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k8 r4 20..95 | 4023",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+2.764074643766353,
+0,
+"NaN",
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+0.0,
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k8 r4 173..188 | 4024",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+"NaN",
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r4 f0 apex 320 | 4029",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+318,
+321
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r4 f0 apex 84 | 4030",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+83,
+84
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r4 f1 apex 277 | 4038",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+277
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r4 f1 apex 215 | 4039",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+215,
+216
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k8 r4 f2 apex 167 | 4047",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+168
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k12 r4 81..314 | 4077",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+270607332.0069001,
+881842320.4904,
+719499160.7126099,
+"NaN",
+"NaN",
+"NaN",
+668128216.8400002,
+346402731.986314,
+"NaN",
+"NaN",
+645957779.1133595,
+271444485.26175004
+]
+},
+"rebuilt": {
+"ok": [
+270607332.0069001,
+871291021.7125654,
+719499160.7126099,
+"NaN",
+"NaN",
+"NaN",
+644711845.6409737,
+"NaN",
+"NaN",
+"NaN",
+633951705.8024092,
+271444485.26175004
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r4 164..180 | 4127",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+192.38480946122925,
+"NaN",
+165.19625000000016,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+173.40600000000003,
+"NaN",
+"NaN",
+930.8100895829082,
+"NaN",
+2038.2273999999998,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+103.68335000000029,
+63.72655000000003,
+"NaN",
+"NaN",
+527.1349029741307,
+1193.2520999999997
+]
+},
+"rebuilt": {
+"ok": [
+192.38480946122925,
+"NaN",
+165.19625000000016,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+173.40600000000003,
+"NaN",
+"NaN",
+930.8100895829082,
+"NaN",
+1952.3280736957506,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+103.68335000000029,
+63.72655000000003,
+"NaN",
+"NaN",
+527.1349029741307,
+1175.2051999532468
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r4 33..153 | 4128",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+8694.826651856152,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+5542.1266005951375,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+1655.4670994308387,
+3308.401846739784,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r4 280..314 | 4129",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1029.3100195069687,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+112.16460000000015,
+421.8370655164506,
+"NaN",
+258.8622535428987,
+860.8502500000004,
+"NaN",
+20.062299999999738,
+4954.841573391861,
+60.39664999999931,
+"NaN",
+"NaN",
+383.2129595526713,
+432.6680334663957,
+671.8145500000004,
+1502.097871685911,
+1671.8373631900165
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+112.16460000000015,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+20.062299999999738,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k24 r4 f0 apex 371 | 4134",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+371
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k4 r5 14..23 | 4179",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+662.21375,
+118.58779999999979,
+"NaN",
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+578.2294099418029,
+118.58779999999979,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k4 r5 f1 apex 24 | 4193",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+23,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k8 r5 8..19 | 4232",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+"NaN",
+1075.4031731505165,
+"NaN",
+1053.1787125000003,
+"NaN",
+938792.5071295984,
+865.5400386870845
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+1075.4031731505165,
+"NaN",
+1053.1787125000003,
+"NaN",
+769719.394955873,
+865.5400386870845
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k8 r5 11..13 | 4233",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+200.99855000000002,
+264.3126000000002,
+965.7352000000001,
+324.6467500000001,
+3337.75155,
+"NaN",
+86528.24911361525,
+1076.14995
+]
+},
+"rebuilt": {
+"ok": [
+200.99855000000002,
+264.3126000000002,
+965.7352000000001,
+324.6467500000001,
+3188.0267963556025,
+"NaN",
+86528.24911361525,
+1076.14995
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k8 r5 f0 apex 5 | 4238",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5,
+24
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "PeakBounds | real n25 k12 r5 f2 apex 2 | 4306",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+2
+]
+},
+"rebuilt": {
+"ok": [
+0,
+24
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n25 k24 r5 19..20 | 4335",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+96.51294999999936,
+1615.2830000000004,
+0,
+2574.66525,
+1062.5579808854714,
+415.06362300363253,
+6412.4787000000015,
+250.20604293078395,
+0,
+6923.44624123987,
+535.6065500000004,
+453.271767242446,
+538.2164472514305,
+7921.85015,
+2048.2573000000048,
+740.0097707952773,
+2546.9972,
+632.582578210272,
+5256.351850000001,
+817.3848500000004,
+1394.7545500000006,
+1572.8244999999997,
+172.70794999999998,
+1965.4564999999993
+]
+},
+"rebuilt": {
+"ok": [
+96.51294999999936,
+1615.2830000000004,
+0.0,
+2574.66525,
+780.2620482324294,
+438.1277,
+6412.4787000000015,
+495.57596217946593,
+0.0,
+5084.054180756473,
+535.6065500000004,
+897.7824418177743,
+794.5825000000004,
+5941.746672924467,
+2048.2573000000048,
+1135.0359499999995,
+2546.9972,
+1252.938243147256,
+4425.4370964660175,
+817.3848500000004,
+1394.7545500000006,
+1572.8244999999997,
+172.70794999999998,
+1965.4564999999993
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k4 r5 44..55 | 4388",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+7755.289187500001,
+0,
+3288527.84467074
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+0.0,
+2316580.8616933264
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r5 f0 apex 32 | 4393",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+18,
+47
+]
+},
+"rebuilt": {
+"ok": [
+0,
+47
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r5 f0 apex 13 | 4395",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+13,
+16
+]
+},
+"rebuilt": {
+"ok": [
+0,
+16
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r5 f1 apex 57 | 4401",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+57,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r5 f1 apex 30 | 4403",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+30,
+31
+]
+},
+"rebuilt": {
+"ok": [
+0,
+31
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k4 r5 f2 apex 29 | 4411",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+28,
+30
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k8 r5 18..19 | 4440",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+468.5873499999998,
+99.1893,
+411.4958000000006,
+36.62314999999944,
+221.45794999999998,
+706.9105,
+0,
+404.51929999999993
+]
+},
+"rebuilt": {
+"ok": [
+468.5873499999998,
+99.1893,
+411.4958000000006,
+36.62314999999944,
+221.45794999999998,
+706.9105,
+1469.1890955319104,
+404.51929999999993
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k8 r5 24..32 | 4441",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15849.723750000001,
+4073.1748000000025,
+5215.812233126149,
+4512.440000000002,
+425.4731699526674,
+1946412.2021500003,
+"NaN",
+108.85906393007156
+]
+},
+"rebuilt": {
+"ok": [
+15709.989592780275,
+4073.1748000000025,
+5215.812233126149,
+4512.440000000002,
+425.4731699526674,
+1479826.2371481708,
+"NaN",
+108.85906393007156
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k8 r5 f2 apex 32 | 4461",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+35
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k12 r5 28..59 | 4491",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4244.826114560214,
+0,
+8586.71215910537,
+20916.772764825317,
+100027.40586963537,
+150940.17845000004,
+718763.9241484557,
+13924.749705403452,
+3233.4599268606207,
+0,
+0,
+11079.370065486346
+]
+},
+"rebuilt": {
+"ok": [
+4081.1307296813375,
+0.0,
+8586.71215910537,
+20373.726037215773,
+75928.44986255195,
+150940.17845000004,
+718763.9241484557,
+13924.749705403452,
+3233.4599268606207,
+0.0,
+0.0,
+11079.370065486346
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k12 r5 43..55 | 4494",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+0,
+0,
+0,
+160.93408373379413,
+37359.652962500004,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+160.93408373379413,
+37359.652962500004,
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r5 f0 apex 9 | 4498",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9,
+22
+]
+},
+"rebuilt": {
+"ok": [
+0,
+22
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r5 f2 apex 32 | 4513",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+30,
+32
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k12 r5 f2 apex 24 | 4515",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+21,
+25
+]
+},
+"rebuilt": {
+"ok": [
+0,
+25
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k24 r5 13..26 | 4543",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0.7009061809055441,
+0.1863924077385792,
+0,
+1.4205048314584223,
+2.06195348063323,
+0.933544117745297,
+1.4821243052586577,
+4.610425744174861,
+0,
+12.611675303615328,
+6.8149500000000005,
+8.35784761065274,
+1.5350209904893513,
+0,
+1.8218420104454558,
+0,
+0.4738603885547066,
+0.38160983529100967,
+0,
+0.4708744067977768,
+0,
+0.14647384131840532,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k24 r5 0..49 | 4545",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+62.233768271774856,
+516.4512285014885,
+255.99161079758997,
+153.23513182485442,
+245.47064261024937,
+88.22428802143483,
+197.9351185361616,
+165.86991740770668,
+398.96905293335806,
+84.6110775517671,
+647.9959650571964,
+461.15702893201467,
+442.0005773171181,
+33.345444174877585,
+302.4834657051921,
+98.4803577267733,
+401.0618375,
+189.2003958444414,
+316.4334179500458,
+111.19470537621132,
+139.43129614412035,
+103.12990951150893,
+147.47318099981547,
+263.4073085639105
+]
+},
+"rebuilt": {
+"ok": [
+62.233768271774856,
+516.4512285014885,
+255.99161079758997,
+153.23513182485442,
+245.47064261024937,
+88.22428802143483,
+197.9351185361616,
+165.86991740770668,
+398.96905293335806,
+84.6110775517671,
+"NaN",
+461.15702893201467,
+442.0005773171181,
+33.345444174877585,
+302.4834657051921,
+98.4803577267733,
+401.0618375,
+189.2003958444414,
+316.4334179500458,
+111.19470537621132,
+139.43129614412035,
+103.12990951150893,
+147.47318099981547,
+263.4073085639105
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n60 k24 r5 20..56 | 4546",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+60.7879761882124,
+505.023509776764,
+249.1845558638875,
+152.66548392430462,
+244.11727539467492,
+86.11823816354564,
+201.93102522404817,
+176.26184576698193,
+483.15623158654773,
+82.7697511416888,
+643.7226970625882,
+458.6515883147084,
+566.9007229871057,
+33.39202617695165,
+298.8298600102341,
+97.71905627672929,
+393.00451250000003,
+183.9685283356418,
+344.66393536081716,
+109.51925718494812,
+138.5042250880661,
+102.25604815154261,
+145.87479924049973,
+257.79331313758064
+]
+},
+"rebuilt": {
+"ok": [
+60.7879761882124,
+505.023509776764,
+249.1845558638875,
+152.66548392430462,
+244.11727539467492,
+86.11823816354564,
+201.93102522404817,
+176.26184576698193,
+483.15623158654773,
+82.7697511416888,
+"NaN",
+458.6515883147084,
+566.9007229871057,
+33.39202617695165,
+298.8298600102341,
+97.71905627672929,
+393.00451250000003,
+183.9685283356418,
+344.66393536081716,
+109.51925718494812,
+138.5042250880661,
+102.25604815154261,
+145.87479924049973,
+257.79331313758064
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r5 f1 apex 43 | 4559",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+42,
+43
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n60 k24 r5 f2 apex 44 | 4566",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+43,
+59
+]
+},
+"rebuilt": {
+"ok": [
+0,
+59
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r5 f0 apex 70 | 4601",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+70,
+71
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r5 f0 apex 86 | 4603",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+86,
+86
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r5 f1 apex 5 | 4611",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+5
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k4 r5 f2 apex 111 | 4619",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+101,
+111
+]
+},
+"rebuilt": {
+"ok": [
+101,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k12 r5 92..133 | 4699",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+80563.28355085796,
+50575.41139922942,
+"NaN",
+9555651.421822283,
+0,
+0,
+0,
+"NaN",
+0,
+4777.813972391161,
+42249.914525
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+66363.30944953441,
+40663.84244633715,
+"NaN",
+9555651.421822283,
+0.0,
+0.0,
+0.0,
+"NaN",
+0.0,
+4777.813972391161,
+42249.914525
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k12 r5 54..131 | 4700",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+36364.959243926816,
+0,
+0,
+12315.958997667658,
+0,
+0,
+0,
+0,
+16252.116465557052,
+103201.80358125
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+36364.959243926816,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+16252.116465557052,
+103201.80358125
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k12 r5 95..138 | 4701",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+0,
+9508215.26812228,
+0,
+0,
+0,
+0,
+0,
+4983.412097893622,
+45478.957425
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+"NaN",
+0.0,
+0.0,
+9508215.26812228,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+4983.412097893622,
+45478.957425
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k12 r5 f1 apex 35 | 4713",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+34,
+35
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k12 r5 f2 apex 129 | 4720",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+125,
+149
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r5 67..85 | 4750",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+372.66270523609177,
+2113.316061789015,
+19130.820327935668,
+2372.708374664957,
+0,
+0,
+14212.683253259638,
+97.9791,
+0,
+0,
+1492.4996356914107,
+0,
+0,
+"NaN",
+0,
+0,
+4634.0912326105945,
+0,
+0,
+0,
+0,
+0,
+"NaN",
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r5 3..31 | 4751",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+13255.534991241017,
+0,
+24257.765251386743,
+0,
+52893.32696020923,
+0,
+0,
+0,
+0,
+0,
+0,
+11320.220612500003,
+0,
+30195.140277506653,
+0,
+0,
+10810.424792952903,
+0,
+15681.238762235593,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+11262.514030637034,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+11320.220612500003,
+"NaN",
+24242.489680543225,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n150 k24 r5 25..96 | 4753",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+7842.36881892775,
+0,
+34332.078687500005,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+"NaN",
+0.0,
+0.0,
+0.0,
+"NaN",
+"NaN",
+6118.164795271185,
+0.0,
+34332.078687500005,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+0.0,
+"NaN",
+0.0,
+"NaN",
+0.0,
+"NaN",
+0.0,
+0.0
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r5 f1 apex 99 | 4764",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+99,
+99
+]
+},
+"rebuilt": {
+"ok": [
+0,
+149
+]
+}
+},
+{
+"id": "PeakBounds | real n150 k24 r5 f2 apex 133 | 4773",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+129,
+133
+]
+},
+"rebuilt": {
+"ok": [
+129,
+149
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k4 r5 239..316 | 4804",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+49.120400000000004,
+0,
+0,
+7.3991652600707765
+]
+},
+"rebuilt": {
+"ok": [
+49.120400000000004,
+0.0,
+0.0,
+6.4134313008390444
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r5 f0 apex 111 | 4810",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+111,
+112
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r5 f1 apex 35 | 4817",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+32,
+35
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k4 r5 f2 apex 286 | 4826",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+285,
+286
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k8 r5 173..257 | 4855",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+355093.51627008547,
+"NaN",
+"NaN",
+"NaN",
+441355.6873969306,
+"NaN",
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+355093.51627008547,
+"NaN",
+"NaN",
+"NaN",
+374346.3383343508,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k8 r5 198..383 | 4857",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+1526797.8851976537,
+499857.5445331531,
+1014868.503484668,
+"NaN",
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+912616.4951421967,
+499857.5445331531,
+1014868.503484668,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k12 r5 166..389 | 4908",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+506527.22173750045,
+60372.16569893434,
+32555.998657420663,
+7151.0420150856935,
+5544.27143627878,
+186318.40419195904,
+11173.438017692162,
+0,
+359549.0313777591,
+61749.9703455788,
+0,
+97278.13563890383
+]
+},
+"rebuilt": {
+"ok": [
+506527.22173750045,
+60372.16569893434,
+32555.998657420663,
+7151.0420150856935,
+5544.27143627878,
+133378.5166327015,
+11173.438017692162,
+0.0,
+359549.0313777591,
+61749.9703455788,
+0.0,
+97278.13563890383
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k12 r5 f2 apex 58 | 4929",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+58,
+60
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | real n400 k24 r5 78..260 | 4961",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15077896.156669544,
+3132732.5494864406,
+31898562.910088263,
+4898182.018756553,
+6852872.545165412,
+884139.4670729033,
+3072353.855913106,
+8143293.958268742,
+53966949.20108749,
+5161046.044740559,
+3790378.8705608067,
+0,
+1542226.3667333487,
+2909632.3695226423,
+4241354.378140369,
+0,
+5587984.159840531,
+5684816.455449135,
+6969040.011560216,
+0,
+3983053.183771716,
+12387138.568562912,
+55235258.98818126,
+44283869.964021824
+]
+},
+"rebuilt": {
+"ok": [
+15077896.156669544,
+3132732.5494864406,
+29600341.62153278,
+4898182.018756553,
+6852872.545165412,
+884139.4670729033,
+2995423.002218506,
+8143293.958268742,
+53966949.20108749,
+5161046.044740559,
+3790378.8705608067,
+0.0,
+1542226.3667333487,
+2909632.3695226423,
+4241354.378140369,
+0.0,
+5587984.159840531,
+4600711.67918857,
+6969040.011560216,
+0.0,
+3983053.183771716,
+12387138.568562912,
+42227101.05567121,
+44283869.964021824
+]
+}
+},
+{
+"id": "PeakBounds | real n400 k24 r5 f1 apex 36 | 4972",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+36,
+36
+]
+},
+"rebuilt": {
+"ok": [
+0,
+399
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n8 k7 r0 5..7 | 5011",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+"NaN",
+"NaN",
+0.5,
+2.5,
+"NaN",
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | ties n22 k4 r1 f1 apex 1 | 5077",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+6
+]
+},
+"rebuilt": {
+"ok": [
+0,
+21
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n12 k2 r2 3..11 | 5115",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15.75,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n12 k2 r2 9..10 | 5116",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1.125,
+0.1875
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.1875
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n16 k8 r3 2..12 | 5158",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4.96875,
+5.34375,
+0,
+0,
+23.75,
+21.96875,
+6.34375,
+4.84375
+]
+},
+"rebuilt": {
+"ok": [
+4.96875,
+5.34375,
+0.0,
+0.0,
+23.75,
+21.96875,
+6.34375,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n16 k8 r3 10..15 | 5160",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4.25,
+5,
+2.9375,
+5,
+0,
+0,
+7.875,
+2.375
+]
+},
+"rebuilt": {
+"ok": [
+4.25,
+"NaN",
+2.9375,
+5.0,
+0.0,
+"NaN",
+7.875,
+2.375
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n17 k3 r5 4..11 | 5262",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+11.875,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+10.325317604355716,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n38 k5 r6 20..28 | 5312",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+10.4375,
+3.4375,
+0,
+11.75,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n38 k5 r6 23..29 | 5313",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0.875,
+5.1875,
+2.375,
+3.25,
+2.75
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+5.1875,
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n13 k3 r7 5..10 | 5365",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+6.5,
+0,
+5.59375
+]
+},
+"rebuilt": {
+"ok": [
+5.4375,
+0.0,
+3.0
+]
+}
+},
+{
+"id": "PeakBounds | ties n13 k3 r7 f1 apex 7 | 5380",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5,
+12
+]
+},
+"rebuilt": {
+"ok": [
+0,
+12
+]
+}
+},
+{
+"id": "BestFragment | ties n9 k8 r8 0..2 | 5398",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 1
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n40 k7 r9 4..26 | 5466",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+22.96875,
+36.3125,
+30,
+36.5625,
+25.90625,
+0,
+17.1875
+]
+},
+"rebuilt": {
+"ok": [
+22.96875,
+36.3125,
+26.490297542043976,
+36.387795116429494,
+25.90625,
+0.0,
+17.1875
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n40 k7 r9 19..31 | 5469",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+13.75,
+21,
+0,
+13.75,
+16.5,
+14,
+12.25
+]
+},
+"rebuilt": {
+"ok": [
+13.533871808233455,
+21.0,
+0.0,
+8.296248045857217,
+16.5,
+14.0,
+12.210917144346014
+]
+}
+},
+{
+"id": "PeakBounds | ties n40 k7 r9 f1 apex 7 | 5482",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5,
+11
+]
+},
+"rebuilt": {
+"ok": [
+0,
+39
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n29 k4 r10 5..11 | 5518",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1.8125,
+"NaN",
+5.8125,
+0
+]
+},
+"rebuilt": {
+"ok": [
+1.8125,
+"NaN",
+3.9435670261941453,
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n34 k3 r12 8..24 | 5617",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+37,
+16.3125,
+10.65625
+]
+},
+"rebuilt": {
+"ok": [
+37.0,
+16.3125,
+11.0
+]
+}
+},
+{
+"id": "PeakBounds | ties n34 k3 r12 f2 apex 12 | 5637",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+6,
+33
+]
+},
+"rebuilt": {
+"ok": [
+0,
+33
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n37 k3 r14 14..31 | 5721",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+27.640625,
+5.5,
+4.625
+]
+},
+"rebuilt": {
+"ok": [
+27.414354794769338,
+5.5,
+4.625
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n11 k5 r15 5..7 | 5769",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0.125,
+"NaN",
+1,
+0.375,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0.125,
+"NaN",
+1.0,
+0.375,
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n11 k5 r15 3..7 | 5770",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+"NaN",
+2.875,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+"NaN",
+2.875,
+0.0,
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | ties n6 k2 r16 f1 apex 5 | 5834",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4,
+5
+]
+},
+"rebuilt": {
+"ok": [
+0,
+5
+]
+}
+},
+{
+"id": "PeakBounds | ties n30 k3 r17 f0 apex 4 | 5870",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+5
+]
+},
+"rebuilt": {
+"ok": [
+0,
+29
+]
+}
+},
+{
+"id": "PeakBounds | ties n30 k3 r17 f1 apex 21 | 5878",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+23
+]
+},
+"rebuilt": {
+"ok": [
+0,
+29
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n31 k8 r18 19..30 | 5917",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+19.75,
+18.5,
+0,
+13.359375,
+12.1875,
+0,
+"NaN",
+7.6875
+]
+},
+"rebuilt": {
+"ok": [
+19.188228080931946,
+18.5,
+0.0,
+13.359375,
+12.1875,
+0.0,
+"NaN",
+7.596311056611486
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n20 k7 r19 5..18 | 5968",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+"NaN",
+0,
+"NaN",
+"NaN",
+0,
+0,
+"NaN"
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0,
+"NaN",
+"NaN",
+0.0,
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | ties n20 k7 r19 f1 apex 10 | 5979",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+6,
+14
+]
+},
+"rebuilt": {
+"ok": [
+0,
+19
+]
+}
+},
+{
+"id": "PeakBounds | ties n20 k7 r19 f2 apex 12 | 5988",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+12
+]
+},
+"rebuilt": {
+"ok": [
+0,
+19
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n19 k6 r20 2..15 | 6016",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+"NaN",
+"NaN",
+7.125,
+"NaN",
+0
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+"NaN",
+"NaN",
+6.865092748735243,
+"NaN",
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n26 k2 r21 10..17 | 6067",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9.875,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+0.0
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n26 k2 r21 5..21 | 6069",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+16.875,
+22.25
+]
+},
+"rebuilt": {
+"ok": [
+16.875,
+21.23789745058722
+]
+}
+},
+{
+"id": "PeakBounds | ties n26 k2 r21 f1 apex 14 | 6083",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+15
+]
+},
+"rebuilt": {
+"ok": [
+0,
+25
+]
+}
+},
+{
+"id": "BestFragment | ties n10 k8 r22 1..3 | 6093",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 2
+},
+"rebuilt": {
+"ok": 5
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n8 k6 r23 0..7 | 6163",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+14,
+9.916666666666666,
+14,
+11.5,
+14.625
+]
+},
+"rebuilt": {
+"ok": [
+0.0,
+14.0,
+9.916666666666666,
+12.695222341898754,
+10.805008462840437,
+14.624307585782429
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | ties n8 k6 r23 0..7 | 6165",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+14,
+9.916666666666666,
+13.375,
+0,
+6.708333333333334
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+14.0,
+9.916666666666666,
+"NaN",
+"NaN",
+6.708333333333334
+]
+}
+},
+{
+"id": "PeakBounds | ties n8 k6 r23 f0 apex 4 | 6169",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+3,
+7
+]
+},
+"rebuilt": {
+"ok": [
+0,
+7
+]
+}
+},
+{
+"id": "PeakBounds | extreme n30 k6 r2 f2 apex 19 | 6391",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+19,
+29
+]
+},
+"rebuilt": {
+"ok": [
+0,
+29
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n17 k4 r4 1..15 | 6471",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+2.597783173720932e+301,
+7.58149954422127e+301,
+2.271008723705304e+301,
+3.7895089621502825e+302
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n17 k4 r4 7..9 | 6474",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1.671932085499274e+300,
+4.879449706353113e+300,
+1.4616201960277783e+300,
+2.4389262684425787e+301
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n23 k2 r5 4..13 | 6522",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1.9418127082404574e+200,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n23 k2 r5 4..17 | 6524",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1.9418127082407787e+200,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | extreme n23 k2 r5 f0 apex 16 | 6528",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+22
+]
+},
+"rebuilt": {
+"ok": [
+16,
+22
+]
+}
+},
+{
+"id": "PeakBounds | extreme n23 k2 r5 f0 apex 1 | 6529",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+22
+]
+},
+"rebuilt": {
+"ok": [
+0,
+14
+]
+}
+},
+{
+"id": "PeakBounds | extreme n23 k2 r5 f0 apex 2 | 6530",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+22
+]
+},
+"rebuilt": {
+"ok": [
+0,
+14
+]
+}
+},
+{
+"id": "PeakBounds | extreme n23 k2 r5 f1 apex 10 | 6536",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+10
+]
+},
+"rebuilt": {
+"ok": [
+4,
+22
+]
+}
+},
+{
+"id": "PeakBounds | extreme n23 k2 r5 f1 apex 4 | 6537",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+22
+]
+},
+"rebuilt": {
+"ok": [
+4,
+22
+]
+}
+},
+{
+"id": "PeakBounds | extreme n23 k2 r5 f1 apex 21 | 6538",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+22
+]
+},
+"rebuilt": {
+"ok": [
+4,
+22
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n8 k3 r7 1..6 | 6619",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+6.270270534966454e+200,
+32.005302002811675,
+6.011760016661782
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | extreme n8 k3 r7 f0 apex 2 | 6623",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+3
+]
+},
+"rebuilt": {
+"ok": [
+0,
+4
+]
+}
+},
+{
+"id": "PeakBounds | extreme n8 k3 r7 f0 apex 3 | 6624",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+3
+]
+},
+"rebuilt": {
+"ok": [
+0,
+4
+]
+}
+},
+{
+"id": "PeakBounds | extreme n8 k3 r7 f0 apex 4 | 6625",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+7
+]
+},
+"rebuilt": {
+"ok": [
+0,
+4
+]
+}
+},
+{
+"id": "PeakBounds | extreme n8 k3 r7 f2 apex 7 | 6640",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+7
+]
+},
+"rebuilt": {
+"ok": [
+7,
+7
+]
+}
+},
+{
+"id": "PeakBounds | extreme n38 k3 r8 f1 apex 24 | 6682",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+24,
+37
+]
+},
+"rebuilt": {
+"ok": [
+0,
+37
+]
+}
+},
+{
+"id": "PeakBounds | extreme n38 k3 r8 f2 apex 14 | 6692",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+14
+]
+},
+"rebuilt": {
+"ok": [
+0,
+37
+]
+}
+},
+{
+"id": "PeakBounds | extreme n34 k4 r9 f0 apex 21 | 6728",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+21,
+33
+]
+},
+"rebuilt": {
+"ok": [
+0,
+33
+]
+}
+},
+{
+"id": "PeakBounds | extreme n34 k4 r9 f1 apex 8 | 6734",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+11
+]
+},
+"rebuilt": {
+"ok": [
+0,
+33
+]
+}
+},
+{
+"id": "FindApex | extreme n24 k4 r11 hw1 | 6808",
+"fn": "FindApex",
+"grade": "DIFF: other value",
+"original": {
+"ok": 8
+},
+"rebuilt": {
+"ok": 16
+}
+},
+{
+"id": "FindApexes | extreme n24 k4 r11 hw1 max3 | 6809",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+8,
+16
+]
+},
+"rebuilt": {
+"ok": [
+16,
+8
+]
+}
+},
+{
+"id": "PeakBounds | extreme n24 k4 r11 f0 apex 21 | 6824",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+21,
+23
+]
+},
+"rebuilt": {
+"ok": [
+0,
+23
+]
+}
+},
+{
+"id": "PeakBounds | extreme n24 k4 r11 f2 apex 1 | 6837",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+1
+]
+},
+"rebuilt": {
+"ok": [
+0,
+23
+]
+}
+},
+{
+"id": "PeakBounds | extreme n20 k4 r13 f1 apex 2 | 6932",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+4
+]
+},
+"rebuilt": {
+"ok": [
+0,
+19
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n24 k6 r14 1..9 | 6970",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+3.667991938132852e+201,
+5.007817876501915e+199,
+0.8188503579600648,
+0,
+2.877800181548821e+200,
+3.5674579466906398
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n24 k6 r14 6..19 | 6972",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5.43648053065459e+201,
+0,
+0,
+0,
+0,
+0.7039382964062334
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | extreme n24 k6 r14 f0 apex 9 | 6975",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+23
+]
+},
+"rebuilt": {
+"ok": [
+5,
+9
+]
+}
+},
+{
+"id": "PeakBounds | extreme n24 k6 r14 f0 apex 5 | 6976",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+23
+]
+},
+"rebuilt": {
+"ok": [
+5,
+23
+]
+}
+},
+{
+"id": "PeakBounds | extreme n24 k6 r14 f0 apex 6 | 6977",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+23
+]
+},
+"rebuilt": {
+"ok": [
+5,
+23
+]
+}
+},
+{
+"id": "PeakBounds | extreme n24 k6 r14 f1 apex 8 | 6983",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+10
+]
+},
+"rebuilt": {
+"ok": [
+8,
+17
+]
+}
+},
+{
+"id": "PeakBounds | extreme n24 k6 r14 f1 apex 5 | 6984",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+23
+]
+},
+"rebuilt": {
+"ok": [
+0,
+6
+]
+}
+},
+{
+"id": "PeakBounds | extreme n24 k6 r14 f2 apex 16 | 6990",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+16,
+16
+]
+},
+"rebuilt": {
+"ok": [
+0,
+17
+]
+}
+},
+{
+"id": "PeakBounds | extreme n24 k6 r14 f2 apex 3 | 6991",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+23
+]
+},
+"rebuilt": {
+"ok": [
+0,
+5
+]
+}
+},
+{
+"id": "PeakBounds | extreme n40 k6 r15 f1 apex 14 | 7035",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+15
+]
+},
+"rebuilt": {
+"ok": [
+0,
+39
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n6 k6 r17 1..2 | 7115",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+8.232236904076226e+300,
+3.039288828526058e+300,
+7.791659776512395e+300,
+5.183266774909156e+300,
+6.984642905566046e+300,
+1.0950247931511847e+301
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | extreme n18 k3 r19 f0 apex 1 | 7218",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+1
+]
+},
+"rebuilt": {
+"ok": [
+0,
+17
+]
+}
+},
+{
+"id": "PeakBounds | extreme n18 k3 r19 f1 apex 15 | 7226",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15,
+17
+]
+},
+"rebuilt": {
+"ok": [
+0,
+17
+]
+}
+},
+{
+"id": "PeakBounds | extreme n18 k3 r19 f2 apex 17 | 7234",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+17,
+17
+]
+},
+"rebuilt": {
+"ok": [
+0,
+17
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n17 k6 r20 0..6 | 7264",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1.3289003863667903e+300,
+4.813255479993325e+301,
+1.948865186694849e+301,
+1.6758766496214722e+301,
+3.054693347762496e+300,
+4.1059378331247843e+301
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n17 k6 r20 7..16 | 7265",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9.24177347513904e+300,
+3.3473552480247505e+302,
+1.355328869928339e+302,
+1.1654803119156995e+302,
+2.124371717071886e+301,
+2.8554546108972965e+302
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n20 k5 r22 7..11 | 7365",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+3.284345111404798e+201,
+0,
+7.795145513207961,
+0,
+3.8661885556355806e+200
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | extreme n20 k5 r22 f0 apex 8 | 7371",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+19
+]
+},
+"rebuilt": {
+"ok": [
+4,
+12
+]
+}
+},
+{
+"id": "PeakBounds | extreme n20 k5 r22 f1 apex 13 | 7381",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+11,
+15
+]
+},
+"rebuilt": {
+"ok": [
+0,
+19
+]
+}
+},
+{
+"id": "PeakBounds | extreme n20 k5 r22 f2 apex 8 | 7387",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+19
+]
+},
+"rebuilt": {
+"ok": [
+7,
+11
+]
+}
+},
+{
+"id": "PeakBounds | extreme n20 k5 r22 f2 apex 3 | 7388",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+19
+]
+},
+"rebuilt": {
+"ok": [
+0,
+11
+]
+}
+},
+{
+"id": "PeakBounds | extreme n20 k5 r22 f2 apex 7 | 7389",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+19
+]
+},
+"rebuilt": {
+"ok": [
+7,
+11
+]
+}
+},
+{
+"id": "PeakBounds | extreme n12 k4 r23 f0 apex 11 | 7424",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+11,
+11
+]
+},
+"rebuilt": {
+"ok": [
+0,
+11
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n18 k4 r24 0..13 | 7470",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1.117192180540645e+202,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n18 k4 r24 7..11 | 7471",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9.153712694517398e+201,
+0,
+0,
+0.2151915062253225
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "InterferenceCorrectedAreas | extreme n18 k4 r24 0..16 | 7472",
+"fn": "InterferenceCorrectedAreas",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1.1180462486709565e+202,
+0,
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+"NaN",
+"NaN",
+"NaN",
+"NaN"
+]
+}
+},
+{
+"id": "PeakBounds | extreme n18 k4 r24 f1 apex 11 | 7484",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+11,
+17
+]
+},
+"rebuilt": {
+"ok": [
+0,
+17
+]
+}
+},
+{
+"id": "PeakBounds | extreme n18 k4 r24 f1 apex 6 | 7485",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+6,
+7
+]
+},
+"rebuilt": {
+"ok": [
+0,
+7
+]
+}
+},
+{
+"id": "PeakBounds | extreme n18 k4 r24 f2 apex 0 | 7491",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+0
+]
+},
+"rebuilt": {
+"ok": [
+0,
+17
+]
+}
+},
+{
+"id": "PeakBounds | extreme n18 k4 r24 f2 apex 8 | 7492",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+8
+]
+},
+"rebuilt": {
+"ok": [
+0,
+10
+]
+}
+},
+{
+"id": "PeakBounds | extreme n18 k4 r24 f2 apex 5 | 7493",
+"fn": "PeakBounds",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+17
+]
+},
+"rebuilt": {
+"ok": [
+0,
+10
+]
+}
+}
+]

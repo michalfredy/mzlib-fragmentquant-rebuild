@@ -1,0 +1,33 @@
+# Assumptions
+
+- A-01 · API-008 PeakBounds / BL-005 · whether the valley walk starts on the apex's own peak (so the apex intensity can be the valley) or on the first point in the walk direction · the walk starts at the apex index with the valley initialised to the apex peak, so a valley is never recorded while the apex peak is the weakest point seen · medium
+- A-02 · BL-005 · whether "the point just beyond the valley exists" means the list index is in range or the scan number is present · both are checked: the list index must be in range before the second comparison, and the scan-number membership test is the separate "scan missing from the chromatogram" clause · high
+- A-03 · BL-005 · whether the discrimination factor is recomputed before or after the valley update on the same point · after the update, so a point that becomes the new valley yields a factor of 0 (or NaN when its intensity is 0) · high
+- A-04 · BL-005 · intensity 0 divided by intensity 0 (the (t - valley)/t factor) · IEEE NaN, which never exceeds the threshold, so a side that decays to zero records no valley · high
+- A-05 · BL-014 Pearson · one-pass sums/sums-of-squares with means, versus a two-pass centred sum · one-pass (sumA, sumB, sumAA, sumBB, sumAB, then variances and covariance from the means) because the rule describes "sums, means and sums of squares" · medium
+- A-06 · BL-014 · what "a spread not more than 1e-20 of its sum of squares" compares against · variance <= 1e-20 * (sum of squared values) is flat, giving NaN · high
+- A-07 · BL-010 SavitzkyGolay9 · whether the "below 0 becomes 0" clamp also applies to the untouched first/last four points · only computed interior points are clamped; the ends are returned exactly as given · medium
+- A-08 · BL-010 · a trace shorter than 9 points · every point lies in the untouched head/tail, so the result equals the input copy · high
+- A-09 · BL-015 Score · how the per-fragment maximum is initialised when every value in the range is negative · maximum starts at 0, so a trace with no positive value in the range scales to nothing and adds nothing to the total · medium
+- A-10 · BL-015 Score · the divisor when some fragments contribute no correlation · the sum of the counted correlations is divided by the total number of fragments (not by the number of positive ones) · high
+- A-11 · BL-022 · the starting value of an interfered fragment's ratio · it starts as the weighted ratio (weighted sum / best weighted sum) and is only lowered by the local min over the apex window · medium
+- A-12 · BL-022 · which scan is "the best fragment's apex within the bounds" on ties · the first scan in the bounds holding the largest best-fragment intensity · high
+- A-13 · BL-022 · the "best fragment is silent" test with a NaN weighted sum · implemented as bestWeight <= 0 (C# semantics), so a NaN weighted sum proceeds to the correction path rather than the uncorrected one · medium
+- A-14 · BL-022 · the clipping minimum when the ceiling is NaN · NaN propagates (C# Math.Min(x, NaN) is NaN), making that fragment's area NaN · medium
+- A-15 · BL-022 · the local ratio divides by the best fragment's value, not by the reference · trace[s] / best[s] with the reference only gating positive scans, as the rule states · high
+- A-16 · API-003 CorrelationsTo · which length the scan range is validated against · the reference's length (identical to the traces' length for non-empty trace sets; the two differ only when there are no traces) · high
+- A-17 · API-011/BL-023 · the accumulator type of the per-fragment correlation sums · double sums of the float inputs, exact float-to-double promotions · medium
+- A-18 · BL-020 TopIndices · ordering of NaN values in a descending ranking · NaN ranks below every number (C# double ordering), ties broken by lower index · medium
+- A-19 · BL-020 TopIndices · a count larger than the number of values · all indices are returned (clamped), still in ascending order · high
+- A-20 · API-012 Quantify(areas, selected, floor) · a fragment index repeated in `selected` · each occurrence is counted and summed again (the flow iterates `selected` as given) · medium
+- A-21 · SCH-001 · the exact Kind strings · "Value", "BelowFloor" and "NotLooked" as the schema spells them · high
+- A-22 · BL-024/BL-025 · the Value field when the kind is not Value · NaN, per the schema's "NaN otherwise, never 0" · high
+- A-23 · BL-021 Area · the baseline · the lesser of the two end-point intensities, subtracted from every trapezoid step · high
+- A-24 · BL-021 Area · an area exactly 0 or exactly at the baseline · returned as 0 (only strictly negative areas are NaN) · high
+- A-25 · BL-009 Smooth · traces of 0 or 1 points · empty for empty input, the single value unchanged for one point · high
+- A-26 · BL-016 ApexScores · the co-elution window when halfWidth is huge · clamped to [0, length-1] using wide arithmetic, so the window is never empty · high
+- A-27 · BL-018 FindApexes · the exclusion distance test between candidates · |kept - candidate| > halfWidth (strictly more than the half-width apart) · high
+- A-28 · BL-018 FindApexes · whether the local-maximum window is inclusive of the half-width · inclusive on both sides, max(0, s-hw) .. min(n-1, s+hw) · high
+- A-29 · BL-001 Cosine · negative cosines · not clipped here; the value is dot/(norms) whenever both norms are positive · medium
+- A-30 · BL-028/BL-029 · an empty trace set for CorrelationsTo vs Score · CorrelationsTo tolerates an empty set and validates against the reference length, while Score/FindApex/ApexScores need a range inside a length-0 trace set and therefore refuse · medium
+- A-31 · BL-033/BL-034 · exception types · std::invalid_argument for structural refusals and std::out_of_range for value refusals; the specification only requires a std::exception-derived throw · high

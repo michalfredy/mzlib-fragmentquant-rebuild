@@ -1,0 +1,62 @@
+{
+ "standard": {
+  "cases": 2926,
+  "run": 2899,
+  "values": 1894,
+  "values_same": 1855,
+  "refusals": 1005,
+  "refused_too": 1005,
+  "refusals_same_kind": 998,
+  "grades": {
+   "value: same": 1855,
+   "refuses: same kind": 998,
+   "DIFF: other value": 37,
+   "not run: a null input (C++ has no null)": 27,
+   "value: within 0.1 %": 2,
+   "refuses: other kind": 7
+  }
+ },
+ "hard_a": {
+  "cases": 8932,
+  "run": 8932,
+  "values": 6278,
+  "values_same": 5893,
+  "refusals": 2654,
+  "refused_too": 2654,
+  "refusals_same_kind": 2654,
+  "grades": {
+   "refuses: same kind": 2654,
+   "value: same": 5893,
+   "DIFF: other value": 385
+  }
+ },
+ "hard_b": {
+  "cases": 8947,
+  "run": 8947,
+  "values": 6234,
+  "values_same": 5818,
+  "refusals": 2713,
+  "refused_too": 2713,
+  "refusals_same_kind": 2713,
+  "grades": {
+   "value: same": 5818,
+   "refuses: same kind": 2713,
+   "DIFF: other value": 412,
+   "value: within 0.1 %": 4
+  }
+ },
+ "background": {
+  "cases": 600,
+  "run": 600,
+  "values": 600,
+  "values_same": 438,
+  "refusals": 0,
+  "refused_too": 0,
+  "refusals_same_kind": 0,
+  "grades": {
+   "value: same": 438,
+   "DIFF: other value": 130,
+   "value: within 0.1 %": 32
+  }
+ }
+}

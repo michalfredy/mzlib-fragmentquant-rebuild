@@ -1,0 +1,2901 @@
+[
+{
+"id": "Score | base8 peak2 n25 k3 r1 | 5",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9971232901021758
+},
+"rebuilt": {
+"ok": 0.9956830265750357
+}
+},
+{
+"id": "CorrelationsTo | base8 peak2 n25 k3 r1 | 7",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9955290776239725,
+0.997437688178132
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9984355417468228,
+0.989414310727322
+]
+}
+},
+{
+"id": "FindApexes | base8 peak2 n25 k3 r1 | 9",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+24,
+1
+]
+},
+"rebuilt": {
+"ok": [
+4,
+16,
+24
+]
+}
+},
+{
+"id": "Score | base6 peak0 n12 k10 r2 | 10",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9988254132834602
+},
+"rebuilt": {
+"ok": 0.9981413004144579
+}
+},
+{
+"id": "BestFragment | base6 peak0 n12 k10 r2 | 11",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 4
+},
+"rebuilt": {
+"ok": 0
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n12 k10 r2 | 12",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9957192920133022,
+0.9961910320581181,
+0.9948314632391275,
+0.9960090077867856,
+0.9937632547883983,
+0.994200345736579,
+0.9962043584460196,
+0.9942407099882303,
+0.9943066865121347
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.0134100769531544,
+1.0089061222159044,
+1.0119606581801075,
+1.0104859411099685,
+1.0163156415067118,
+1.0128853968543978,
+1.026804572541655,
+1.0107004799519679,
+1.0079146354749455
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n12 k10 r2 | 14",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+8
+]
+},
+"rebuilt": {
+"ok": [
+6,
+3,
+0
+]
+}
+},
+{
+"id": "CorrelationsTo | base4 peak0 n60 k10 r4 | 22",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9880287458320502,
+0.9919008606169585,
+0.9883250638535361,
+0.9875909163502986,
+0.9909759083505165,
+0.9900235615409563,
+0.9861593716360589,
+0.9929420498905076,
+0.9908525467520656
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9880293846287166,
+0.9919014664565804,
+0.988327087466079,
+0.987598181788761,
+0.9909773283903568,
+0.9900282990812453,
+0.9861577053710404,
+0.9929440918155792,
+0.9908544938456366
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n12 k10 r5 | 25",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9983244891063074
+},
+"rebuilt": {
+"ok": 0.9974082213688457
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n12 k10 r5 | 26",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 9
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n12 k10 r5 | 27",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9987341713137171,
+0.9960723082619563,
+0.999572522309248,
+0.9965803509374713,
+0.9990559887874413,
+0.9979440031008434,
+0.9978063068562526,
+0.9995911867043356,
+0.9979726474313619
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.00735810963231,
+1.0016141446738123,
+0.9987397042981042,
+0.990670280718121,
+1.000046495998088,
+1.007520518316808,
+0.9943622632876522,
+0.9989202045292731,
+1.0019423196464294
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n12 k10 r5 | 29",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5,
+0
+]
+},
+"rebuilt": {
+"ok": [
+6,
+0
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n25 k10 r6 | 30",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9984761553065538
+},
+"rebuilt": {
+"ok": 0.9952624745444731
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n25 k10 r6 | 31",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 8
+},
+"rebuilt": {
+"ok": 3
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n25 k10 r6 | 32",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9990775731583881,
+0.9970369313121185,
+0.9964827854683506,
+0.9974364210945319,
+0.9984260696300222,
+0.9972170810765935,
+0.9986353360035112,
+0.9990465054646325,
+0.9981076741677194
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9960729973259821,
+0.9964006010206097,
+1.0023410856344486,
+0.997373752744071,
+0.9942180706277626,
+0.9949577449891778,
+1.0000984736557041,
+0.9989390062669431,
+0.9978289918343345
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n25 k10 r6 | 34",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+0,
+6,
+19
+]
+},
+"rebuilt": {
+"ok": [
+3,
+7,
+16
+]
+}
+},
+{
+"id": "Score | base8 peak2 n60 k3 r7 | 35",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.990608765981333
+},
+"rebuilt": {
+"ok": 0.9902864666769098
+}
+},
+{
+"id": "CorrelationsTo | base8 peak2 n60 k3 r7 | 37",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9788869106288394,
+0.975951329502117
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9961139815203046,
+0.978539033293614
+]
+}
+},
+{
+"id": "FindApexes | base8 peak2 n60 k3 r7 | 39",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+18,
+13,
+41
+]
+},
+"rebuilt": {
+"ok": [
+3,
+45,
+22
+]
+}
+},
+{
+"id": "Score | base8 peak2 n25 k6 r9 | 45",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9983241667241418
+},
+"rebuilt": {
+"ok": 0.9988996055937994
+}
+},
+{
+"id": "CorrelationsTo | base8 peak2 n25 k6 r9 | 47",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9988019532878224,
+0.9960504289137512,
+0.9978705719919398,
+0.9980715950311725,
+0.9977499497083316
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.003908124811843,
+1.0022322452001697,
+0.9969922803235731,
+0.9955568236716875,
+0.9984186484534538
+]
+}
+},
+{
+"id": "FindApexes | base8 peak2 n25 k6 r9 | 49",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+17,
+23,
+7
+]
+},
+"rebuilt": {
+"ok": [
+10,
+21,
+14
+]
+}
+},
+{
+"id": "CorrelationsTo | base8 peak4 n60 k3 r10 | 52",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9951812139851413,
+0.9953832398546808
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9951763324681251,
+0.9953843893195483
+]
+}
+},
+{
+"id": "Score | base6 peak0 n12 k3 r11 | 55",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.998001272739384
+},
+"rebuilt": {
+"ok": 0.9965496336813578
+}
+},
+{
+"id": "BestFragment | base6 peak0 n12 k3 r11 | 56",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n12 k3 r11 | 57",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9957107999677473,
+0.9992656031237687
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9953733984688563,
+1.0011898322098227
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n12 k3 r11 | 59",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9,
+2
+]
+},
+"rebuilt": {
+"ok": [
+0,
+8
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n25 k3 r20 | 100",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9985742336331781
+},
+"rebuilt": {
+"ok": 0.9970902254759958
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n25 k3 r20 | 101",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 1
+},
+"rebuilt": {
+"ok": 0
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n25 k3 r20 | 102",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9975780364655048,
+0.9969465896671834
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.029313129420096,
+1.023682232412921
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n25 k3 r20 | 104",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+18,
+22,
+2
+]
+},
+"rebuilt": {
+"ok": [
+0,
+4,
+24
+]
+}
+},
+{
+"id": "CorrelationsTo | base6 peak2 n60 k10 r22 | 112",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9927834139373058,
+0.9944385616400423,
+0.9953595055573636,
+0.9945928243635045,
+0.9915750261573135,
+0.9936738396756598,
+0.9848037939561786,
+0.9947390345827047,
+0.9926155314273544
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9927839868596359,
+0.99443921149241,
+0.9953600409306513,
+0.9945946179845593,
+0.9915757409841525,
+0.9936771315070859,
+0.9847964017797605,
+0.9947387469499442,
+0.9926162742111694
+]
+}
+},
+{
+"id": "Score | base6 peak0 n25 k6 r25 | 125",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9985410576840356
+},
+"rebuilt": {
+"ok": 0.9988368931759727
+}
+},
+{
+"id": "BestFragment | base6 peak0 n25 k6 r25 | 126",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 1
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n25 k6 r25 | 127",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9967611228740709,
+0.999021550173155,
+0.997899253926088,
+0.9983763033522506,
+0.9988106160627196
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.0014991519694718,
+0.9966305288501524,
+0.9919058926556468,
+0.9992079943300024,
+0.997280074721065
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n25 k6 r25 | 129",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+12,
+17,
+3
+]
+},
+"rebuilt": {
+"ok": [
+11,
+16,
+4
+]
+}
+},
+{
+"id": "Score | base6 peak0 n60 k10 r27 | 135",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.994088773145976
+},
+"rebuilt": {
+"ok": 0.9922177461664038
+}
+},
+{
+"id": "BestFragment | base6 peak0 n60 k10 r27 | 136",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 6
+},
+"rebuilt": {
+"ok": 4
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n60 k10 r27 | 137",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9932869941653983,
+0.9925078534894476,
+0.9849432854681448,
+0.9934655790742235,
+0.9911940972816826,
+0.995209708276931,
+0.9967756320909782,
+0.987361674460941,
+0.9863752761746722
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9810704201265346,
+1.012513447182894,
+0.9940191609153413,
+1.0024035193321463,
+0.998284248672925,
+1.0076840120040975,
+0.9976062884227148,
+0.9935898494791269,
+0.9684550519763762
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n60 k10 r27 | 139",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+32,
+35,
+0
+]
+},
+"rebuilt": {
+"ok": [
+4,
+36,
+31
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n25 k3 r31 | 155",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9982579205773695
+},
+"rebuilt": {
+"ok": 1.0015343189579917
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n25 k3 r31 | 156",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n25 k3 r31 | 157",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9972789631931827,
+0.9985036468098735
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.998488456016217,
+1.00189844084724
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n25 k3 r31 | 159",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+8,
+2,
+24
+]
+},
+"rebuilt": {
+"ok": [
+23,
+12,
+6
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n12 k6 r33 | 165",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9985623341692467
+},
+"rebuilt": {
+"ok": 0.9999839402243776
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n12 k6 r33 | 166",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 2
+},
+"rebuilt": {
+"ok": 5
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n12 k6 r33 | 167",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9991065568050791,
+0.999261005044513,
+0.997936936685655,
+0.9951760651009035,
+0.9988917828637097
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.999229562703698,
+1.0005530313915287,
+0.98859881013721,
+0.9959255399244439,
+0.9991971860175176
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n12 k6 r33 | 169",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+7,
+2
+]
+},
+"rebuilt": {
+"ok": [
+11,
+2,
+5
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n25 k3 r38 | 190",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9989134239955669
+},
+"rebuilt": {
+"ok": 0.9980471457688141
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n25 k3 r38 | 191",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 2
+},
+"rebuilt": {
+"ok": 0
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n25 k3 r38 | 192",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9980717952477942,
+0.9986743437702379
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.0025000633093817,
+1.005901681728765
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n25 k3 r38 | 194",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5,
+11,
+22
+]
+},
+"rebuilt": {
+"ok": [
+15,
+0,
+5
+]
+}
+},
+{
+"id": "Score | base6 peak0 n60 k10 r39 | 195",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9915829058741714
+},
+"rebuilt": {
+"ok": 0.997050832226838
+}
+},
+{
+"id": "BestFragment | base6 peak0 n60 k10 r39 | 196",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 5
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n60 k10 r39 | 197",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9898669861984526,
+0.9820000695530422,
+0.9894791704740411,
+0.9842131682794407,
+0.9952474493280242,
+0.9787137239243581,
+0.9940014022597646,
+0.993662508811968,
+0.9898767534741248
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9927518597165587,
+1.0479055253237946,
+1.0145398506167371,
+1.0125510130938584,
+0.9948017399039486,
+0.9586103707266487,
+0.9958256601508124,
+1.0012509972917563,
+0.9849126586787027
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n60 k10 r39 | 199",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+22,
+26,
+59
+]
+},
+"rebuilt": {
+"ok": [
+48,
+55,
+45
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n25 k10 r42 | 210",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.994946599512342
+},
+"rebuilt": {
+"ok": 1.000417410384669
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n25 k10 r42 | 211",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 9
+},
+"rebuilt": {
+"ok": 3
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n25 k10 r42 | 212",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9943436826459513,
+0.9953899996916369,
+0.9929699559237251,
+0.990668585841955,
+0.995649312577423,
+0.9866480040787863,
+0.9883789004748971,
+0.9854199960075886,
+0.9973701344169256
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9838203090516532,
+0.9791376005492982,
+1.0463544465174515,
+1.0037089033820228,
+1.0019471537198248,
+0.9857158589432888,
+0.9910681970728747,
+0.9535050640455586,
+0.9821720619703211
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n25 k10 r42 | 214",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+16,
+19,
+1
+]
+},
+"rebuilt": {
+"ok": [
+17,
+20,
+7
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n12 k10 r44 | 220",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9984552615314334
+},
+"rebuilt": {
+"ok": 0.9985430911126401
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n12 k10 r44 | 221",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 7
+},
+"rebuilt": {
+"ok": 0
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n12 k10 r44 | 222",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9966564439236869,
+0.9968672562878587,
+0.9978621289416595,
+0.9976133658177095,
+0.9959294735438634,
+0.9965922246452716,
+0.9969332403108911,
+0.9948550216233586,
+0.9945137170848685
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9986948106375428,
+1.0081250178175143,
+1.0044952340653068,
+1.0006858302202484,
+1.0010726501928726,
+0.9960499230228077,
+1.0009108749129796,
+1.0064747017345395,
+1.0044487309064112
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n12 k10 r44 | 224",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+5
+]
+},
+"rebuilt": {
+"ok": [
+3,
+0,
+6
+]
+}
+},
+{
+"id": "CorrelationsTo | base6 peak2 n60 k10 r45 | 227",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.997513139425,
+0.9900851524887412,
+0.9945040438569241,
+0.9984301400413783,
+0.9978182269886477,
+0.9956660749940435,
+0.99265270564144,
+0.9982553684911878,
+0.9930665820734471
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9975132955429263,
+0.990082621865513,
+0.9945042038162527,
+0.9984302054646322,
+0.9978185260941529,
+0.9956664006348563,
+0.9926526887857143,
+0.9982554914926032,
+0.9930710259719976
+]
+}
+},
+{
+"id": "CorrelationsTo | base8 peak4 n25 k3 r47 | 237",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9949929373662548,
+0.9945752942455285
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9949975405147036,
+0.994579239395872
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n60 k6 r48 | 240",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9965073112871901
+},
+"rebuilt": {
+"ok": 1.0056184449707957
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n60 k6 r48 | 241",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 1
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n60 k6 r48 | 242",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9929995995141774,
+0.9951786371353716,
+0.9948546061410599,
+0.9952301203012508,
+0.9954650603026479
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9802037521072715,
+0.978258827796584,
+1.0124600232543144,
+0.9810209741087076,
+0.9834273218543725
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n60 k6 r48 | 244",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+59,
+54,
+0
+]
+},
+"rebuilt": {
+"ok": [
+15,
+32,
+56
+]
+}
+},
+{
+"id": "CorrelationsTo | base6 peak2 n25 k10 r49 | 247",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9952203404796878,
+0.9979465916601354,
+0.997254628222875,
+0.9985281904272693,
+0.9920949684388116,
+0.9970960343450057,
+0.9976558921432556,
+0.9937230253032822,
+0.998705522840077
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9952224246459516,
+0.9979470616339373,
+0.9972549763253348,
+0.9985288139767414,
+0.9920956937074519,
+0.9970965577900934,
+0.9976559778844888,
+0.9937237393527373,
+0.9987062615151207
+]
+}
+},
+{
+"id": "CorrelationsTo | base6 peak2 n60 k6 r50 | 252",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9873658607846637,
+0.9923922352355888,
+0.977256152061658,
+0.9905934326968633,
+0.993551206687548
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9873632720280189,
+0.9923884728884691,
+0.977262964586419,
+0.9905956567241531,
+0.99354585596877
+]
+}
+},
+{
+"id": "CorrelationsTo | base4 peak0 n60 k6 r51 | 257",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9879513174189443,
+0.9919099001637408,
+0.9924237052484314,
+0.9876830801355404,
+0.9876536290478978
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.987958398031416,
+0.9919141645823599,
+0.99242668234333,
+0.9876838866371775,
+0.9876571202323975
+]
+}
+},
+{
+"id": "Score | base6 peak0 n25 k3 r55 | 275",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9973714120987615
+},
+"rebuilt": {
+"ok": 0.9998659235780903
+}
+},
+{
+"id": "BestFragment | base6 peak0 n25 k3 r55 | 276",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 1
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n25 k3 r55 | 277",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.999381714174572,
+0.9935898047958529
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.000043645833034,
+1.0140089729611237
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n25 k3 r55 | 279",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+16,
+11,
+6
+]
+},
+"rebuilt": {
+"ok": [
+1,
+5,
+13
+]
+}
+},
+{
+"id": "Score | base8 peak2 n12 k10 r56 | 280",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9979077555635778
+},
+"rebuilt": {
+"ok": 1.0014712257069303
+}
+},
+{
+"id": "BestFragment | base8 peak2 n12 k10 r56 | 281",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 4
+},
+"rebuilt": {
+"ok": 0
+}
+},
+{
+"id": "CorrelationsTo | base8 peak2 n12 k10 r56 | 282",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9979092297525007,
+0.9964625138543244,
+0.9986305271991792,
+0.9995923878232014,
+0.9991611017716927,
+0.9975061648399737,
+0.9985154934932289,
+0.9963721847995975,
+0.9917177578646637
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9977404200284998,
+0.9844941930502958,
+0.998222039085667,
+1.0002938307673694,
+0.9972928604550189,
+1.0030379867025152,
+0.9965721824953617,
+1.002247357602112,
+1.001144679742901
+]
+}
+},
+{
+"id": "FindApexes | base8 peak2 n12 k10 r56 | 284",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+5,
+8
+]
+},
+"rebuilt": {
+"ok": [
+10,
+2,
+5
+]
+}
+},
+{
+"id": "Score | base6 peak0 n25 k3 r57 | 285",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9990124407572103
+},
+"rebuilt": {
+"ok": 0.9974453144024812
+}
+},
+{
+"id": "BestFragment | base6 peak0 n25 k3 r57 | 286",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n25 k3 r57 | 287",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9986843956094431,
+0.9988863266641222
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9955557994613834,
+0.997455237233686
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n25 k3 r57 | 289",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15,
+22,
+19
+]
+},
+"rebuilt": {
+"ok": [
+9,
+24,
+15
+]
+}
+},
+{
+"id": "Score | base8 peak2 n12 k6 r58 | 290",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9965734948103872
+},
+"rebuilt": {
+"ok": 0.9964818413789368
+}
+},
+{
+"id": "BestFragment | base8 peak2 n12 k6 r58 | 291",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 5
+},
+"rebuilt": {
+"ok": 1
+}
+},
+{
+"id": "CorrelationsTo | base8 peak2 n12 k6 r58 | 292",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9932036140318098,
+0.9907421485946298,
+0.9925289611857214,
+0.9862879369136616,
+0.9933982959133251
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9911444575957732,
+0.9669473233215761,
+0.9712159156451089,
+0.9752841072020257,
+0.9796996617086084
+]
+}
+},
+{
+"id": "FindApexes | base8 peak2 n12 k6 r58 | 294",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4,
+0,
+10
+]
+},
+"rebuilt": {
+"ok": [
+3,
+0,
+9
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n60 k10 r59 | 295",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9936653773119051
+},
+"rebuilt": {
+"ok": 1.001079416825316
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n60 k10 r59 | 296",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 3
+},
+"rebuilt": {
+"ok": 4
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n60 k10 r59 | 297",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9764942879570903,
+0.9712335594544672,
+0.9767316402494544,
+0.9747323233530367,
+0.9761492550129673,
+0.9744819474184928,
+0.9712057157326038,
+0.9730629911843441,
+0.9535459829156835
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9513828880511477,
+1.0390573941325358,
+0.9632661257833348,
+0.9898623039388039,
+0.9445141010736715,
+0.9445032742782475,
+0.9481332347109623,
+0.9938923603244736,
+0.8850065004032048
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n60 k10 r59 | 299",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+2,
+7,
+56
+]
+},
+"rebuilt": {
+"ok": [
+10,
+1,
+6
+]
+}
+},
+{
+"id": "Score | base8 peak2 n60 k6 r62 | 310",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9973471580444725
+},
+"rebuilt": {
+"ok": 1.000034040778776
+}
+},
+{
+"id": "BestFragment | base8 peak2 n60 k6 r62 | 311",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 3
+},
+"rebuilt": {
+"ok": 5
+}
+},
+{
+"id": "CorrelationsTo | base8 peak2 n60 k6 r62 | 312",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9938781171012835,
+0.996380391629305,
+0.9980212801761903,
+0.9964682744315693,
+0.995752900572591
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.004471588852264,
+0.9817413678816753,
+0.9876161041469295,
+0.9978118071314235,
+1.0105106724098105
+]
+}
+},
+{
+"id": "FindApexes | base8 peak2 n60 k6 r62 | 314",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+17,
+13,
+24
+]
+},
+"rebuilt": {
+"ok": [
+55,
+15,
+12
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n60 k3 r64 | 320",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9964502644727801
+},
+"rebuilt": {
+"ok": 0.9965312288883132
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n60 k3 r64 | 322",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.997555871516223,
+0.99419507792703
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.0046450997948133,
+0.9877384756568588
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n60 k3 r64 | 324",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+46,
+40,
+28
+]
+},
+"rebuilt": {
+"ok": [
+2,
+49,
+39
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n12 k6 r65 | 325",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9984018558246684
+},
+"rebuilt": {
+"ok": 0.9989245740785594
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n12 k6 r65 | 326",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 5
+},
+"rebuilt": {
+"ok": 0
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n12 k6 r65 | 327",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9981955680112412,
+0.9973144390235648,
+0.9975215811224071,
+0.9961188912483858,
+0.9980329494399888
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9981038900927363,
+0.9996004589085364,
+0.9981193855735161,
+0.9950941030119919,
+0.9954971219239338
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n12 k6 r65 | 329",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+7,
+2
+]
+},
+"rebuilt": {
+"ok": [
+5,
+11,
+8
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n60 k10 r66 | 330",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9930684087016124
+},
+"rebuilt": {
+"ok": 1.009075185540818
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n60 k10 r66 | 331",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 8
+},
+"rebuilt": {
+"ok": 1
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n60 k10 r66 | 332",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9916375392498117,
+0.9825451644075675,
+0.9931207860005518,
+0.9803661841585403,
+0.9836038074425493,
+0.9940765228949686,
+0.9811253793547526,
+0.9928534692771784,
+0.9940646704923584
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9909090157249032,
+0.96804633116502,
+1.01015756011568,
+0.9393022146244759,
+1.005985225816514,
+0.9822480947425968,
+0.9714716515718042,
+1.0100014518940408,
+0.9717213291318695
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n60 k10 r66 | 334",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+21,
+25,
+55
+]
+},
+"rebuilt": {
+"ok": [
+38,
+20,
+24
+]
+}
+},
+{
+"id": "Score | base6 peak0 n12 k3 r67 | 335",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9981479065409268
+},
+"rebuilt": {
+"ok": 0.9977485023801075
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n12 k3 r67 | 337",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9974703020529713,
+0.9974937460194331
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9981330628146096,
+1.002993334883176
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n12 k3 r67 | 339",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9,
+5,
+0
+]
+},
+"rebuilt": {
+"ok": [
+2,
+10
+]
+}
+},
+{
+"id": "Score | base8 peak2 n12 k3 r74 | 370",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9986860647018113
+},
+"rebuilt": {
+"ok": 0.9967020587767567
+}
+},
+{
+"id": "CorrelationsTo | base8 peak2 n12 k3 r74 | 372",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9988232641994825,
+0.9982726245231005
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.000321290284559,
+0.9937748353256365
+]
+}
+},
+{
+"id": "FindApexes | base8 peak2 n12 k3 r74 | 374",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4,
+1,
+11
+]
+},
+"rebuilt": {
+"ok": [
+4,
+1
+]
+}
+},
+{
+"id": "Score | base8 peak2 n25 k6 r76 | 380",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9961725240390019
+},
+"rebuilt": {
+"ok": 1.0083432757614599
+}
+},
+{
+"id": "BestFragment | base8 peak2 n25 k6 r76 | 381",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 1
+}
+},
+{
+"id": "CorrelationsTo | base8 peak2 n25 k6 r76 | 382",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9921619720219155,
+0.9985972555923026,
+0.9913771422671871,
+0.9960642940994611,
+0.9986598915006597
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+1.0130171295488792,
+0.9968058716904183,
+0.9650112778582475,
+0.9884013294580581,
+0.9953871648533631
+]
+}
+},
+{
+"id": "FindApexes | base8 peak2 n25 k6 r76 | 384",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+14,
+19,
+6
+]
+},
+"rebuilt": {
+"ok": [
+12,
+21,
+15
+]
+}
+},
+{
+"id": "CorrelationsTo | base8 peak4 n60 k3 r77 | 387",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9960456877773063,
+0.9829758856530934
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9960480129465289,
+0.982963423788516
+]
+}
+},
+{
+"id": "Score | base8 peak4 n60 k6 r78 | 390",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9911745360492076
+},
+"rebuilt": {
+"ok": 0.9911774059034547
+}
+},
+{
+"id": "CorrelationsTo | base8 peak4 n60 k6 r78 | 392",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9764770785945917,
+0.9772744762856629,
+0.9643160347959244,
+0.9771839300288764,
+0.975981529654352
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9764742831500529,
+0.9772791296472063,
+0.9643205677935408,
+0.977182337563478,
+0.9759792324483706
+]
+}
+},
+{
+"id": "CorrelationsTo | base4 peak0 n60 k10 r79 | 397",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9891921037994011,
+0.997884414134997,
+0.9856987339759342,
+0.9934638306867027,
+0.9967818581156722,
+0.9975303737763687,
+0.996979880860819,
+0.9948731946307414,
+0.9907956766897437
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9891865553014265,
+0.9978852488382923,
+0.9856977959932027,
+0.9934681163410936,
+0.9967808627180551,
+0.9975308068904148,
+0.9969806901554511,
+0.9948737031210804,
+0.9907951582782321
+]
+}
+},
+{
+"id": "Score | base6 peak2 n60 k3 r81 | 405",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9889594412141696
+},
+"rebuilt": {
+"ok": 0.9889542150104548
+}
+},
+{
+"id": "Score | base4 peak-2 n25 k6 r84 | 420",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9980455583746616
+},
+"rebuilt": {
+"ok": 0.9996836336413284
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n25 k6 r84 | 421",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 2
+},
+"rebuilt": {
+"ok": 3
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n25 k6 r84 | 422",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9955956706853921,
+0.9985371203042092,
+0.9975880390523872,
+0.9978268436114726,
+0.9969913579569624
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9967881711807527,
+0.9934344940545763,
+0.9959917774974913,
+0.9948910761747608,
+0.9908572367678417
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n25 k6 r84 | 424",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+4,
+9,
+18
+]
+},
+"rebuilt": {
+"ok": [
+2,
+10,
+7
+]
+}
+},
+{
+"id": "CorrelationsTo | base4 peak0 n60 k6 r85 | 427",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.973836471871557,
+0.9942519834876987,
+0.993604185730123,
+0.9849326947241585,
+0.9962106431333951
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9738438492451433,
+0.9942523062959789,
+0.9936051105539453,
+0.9849309069424691,
+0.9962096319409295
+]
+}
+},
+{
+"id": "Score | base6 peak0 n25 k10 r88 | 440",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9982119738914772
+},
+"rebuilt": {
+"ok": 1.0011707847857974
+}
+},
+{
+"id": "BestFragment | base6 peak0 n25 k10 r88 | 441",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 9
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n25 k10 r88 | 442",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9971004734104345,
+0.9916229950291168,
+0.9968456362729602,
+0.9976903678728027,
+0.9967593540085679,
+0.9974896879219894,
+0.996976670891128,
+0.997961212780979,
+0.998111316747
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9939460743813662,
+1.0005608339516836,
+0.997347023439227,
+1.0034218065797171,
+0.9933397103795523,
+1.0014009815649465,
+0.9945622974902839,
+0.9993153972476423,
+0.9979304807394032
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n25 k10 r88 | 444",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+19,
+13,
+0
+]
+},
+"rebuilt": {
+"ok": [
+9,
+17,
+12
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n12 k10 r92 | 460",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9979593996983056
+},
+"rebuilt": {
+"ok": 0.996000973503743
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n12 k10 r92 | 461",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 6
+},
+"rebuilt": {
+"ok": 5
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n12 k10 r92 | 462",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9968523993629441,
+0.9992742471776959,
+0.9955456886622175,
+0.9989313541227346,
+0.998477960958577,
+0.9993721099203641,
+0.9987824802537121,
+0.9914340575776862,
+0.996968521428542
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9948136243601813,
+0.9986569781838839,
+0.988678469628244,
+1.0007398526522922,
+1.0004352356818622,
+1.0002993171135837,
+0.9985490860190251,
+0.980511091966396,
+1.0003945883565568
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n12 k10 r92 | 464",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+7,
+1
+]
+},
+"rebuilt": {
+"ok": [
+9,
+5,
+1
+]
+}
+},
+{
+"id": "CorrelationsTo | base6 peak2 n12 k6 r94 | 472",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9917149244799586,
+0.9950281257695441,
+0.9932775173377245,
+0.9944099278771756,
+0.9930792755474699
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9917111009490586,
+0.9950237297625043,
+0.9932750926981907,
+0.9944059516480223,
+0.9930775920427648
+]
+}
+},
+{
+"id": "CorrelationsTo | base8 peak4 n60 k6 r97 | 487",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9799455846758944,
+0.9814537753392203,
+0.9906560774861736,
+0.9882009373473485,
+0.9902829031507082
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9799446591275165,
+0.9814497504105907,
+0.9906546092452817,
+0.9881998117835085,
+0.9902792248976386
+]
+}
+},
+{
+"id": "Score | base8 peak2 n25 k6 r98 | 490",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9972614116472176
+},
+"rebuilt": {
+"ok": 1.0042748599233653
+}
+},
+{
+"id": "BestFragment | base8 peak2 n25 k6 r98 | 491",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 1
+},
+"rebuilt": {
+"ok": 4
+}
+},
+{
+"id": "CorrelationsTo | base8 peak2 n25 k6 r98 | 492",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.99734114564806,
+0.9967797575983747,
+0.9976744870231556,
+0.9912575037878575,
+0.9975651271855357
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9962167636790541,
+0.9933210292711512,
+0.995763315241932,
+1.0087009800613185,
+0.9934819042626238
+]
+}
+},
+{
+"id": "FindApexes | base8 peak2 n25 k6 r98 | 494",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+15,
+20,
+0
+]
+},
+"rebuilt": {
+"ok": [
+7,
+0,
+12
+]
+}
+},
+{
+"id": "Score | base6 peak0 n25 k3 r103 | 515",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9976715072540202
+},
+"rebuilt": {
+"ok": 1.002744312037443
+}
+},
+{
+"id": "BestFragment | base6 peak0 n25 k3 r103 | 516",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 1
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n25 k3 r103 | 517",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9958933871398558,
+0.9949840826449965
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9982837509291087,
+0.9983826914325317
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n25 k3 r103 | 519",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+2,
+7,
+24
+]
+},
+"rebuilt": {
+"ok": [
+16,
+24,
+2
+]
+}
+},
+{
+"id": "Score | base6 peak0 n25 k6 r104 | 520",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.998426211996744
+},
+"rebuilt": {
+"ok": 0.9997014942398567
+}
+},
+{
+"id": "BestFragment | base6 peak0 n25 k6 r104 | 521",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 4
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "CorrelationsTo | base6 peak0 n25 k6 r104 | 522",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9962494364695759,
+0.9935666846231719,
+0.9967994968718634,
+0.9980175620250041,
+0.9969903293513377
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9959201271954918,
+0.9995861089374385,
+1.0048853347829585,
+0.9942265147880894,
+0.9979215969362443
+]
+}
+},
+{
+"id": "FindApexes | base6 peak0 n25 k6 r104 | 524",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+23,
+19,
+6
+]
+},
+"rebuilt": {
+"ok": [
+16,
+23,
+12
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n25 k3 r109 | 545",
+"fn": "Score",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0.9943093672230834
+},
+"rebuilt": {
+"ok": 0.9787004503226049
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n25 k3 r109 | 546",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 0
+},
+"rebuilt": {
+"ok": 2
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n25 k3 r109 | 547",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.9899956922449414,
+0.9973734482886573
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9609353140341604,
+1.0023315574975828
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n25 k3 r109 | 549",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+11,
+6,
+20
+]
+},
+"rebuilt": {
+"ok": [
+23,
+15,
+8
+]
+}
+},
+{
+"id": "CorrelationsTo | base8 peak4 n60 k3 r110 | 552",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9901198268177891,
+0.9796085754218049
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9901205263356108,
+0.9796021776036721
+]
+}
+},
+{
+"id": "CorrelationsTo | base6 peak2 n25 k10 r111 | 557",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9973553491682138,
+0.9961991735065976,
+0.9971318939444987,
+0.9979224346789543,
+0.9922494400423606,
+0.9937433534619167,
+0.9958300472391323,
+0.9962617365996466,
+0.9981782719044126
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9973556134800663,
+0.996199493348769,
+0.9971329768848114,
+0.9979229574308429,
+0.9922506347576346,
+0.9937458908372572,
+0.9958301062501136,
+0.9962622631299294,
+0.9981788990090446
+]
+}
+},
+{
+"id": "CorrelationsTo | base6 peak2 n25 k10 r113 | 567",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9947940244046612,
+0.9971930015321496,
+0.9939905545074923,
+0.9964367202782656,
+0.9958970208086089,
+0.990757819632641,
+0.9960349514588304,
+0.9969760652253735,
+0.996861601934945
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9947933198579344,
+0.9971923808133613,
+0.9939884400517105,
+0.9964354997928015,
+0.995898046065146,
+0.9907622857989411,
+0.9960341664874842,
+0.9969751109011078,
+0.9968615944166687
+]
+}
+},
+{
+"id": "Score | base4 peak-2 n12 k10 r117 | 585",
+"fn": "Score",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": 0.9966484437468738
+},
+"rebuilt": {
+"ok": 0.9962466060025305
+}
+},
+{
+"id": "BestFragment | base4 peak-2 n12 k10 r117 | 586",
+"fn": "BestFragment",
+"grade": "DIFF: other value",
+"original": {
+"ok": 7
+},
+"rebuilt": {
+"ok": 8
+}
+},
+{
+"id": "CorrelationsTo | base4 peak-2 n12 k10 r117 | 587",
+"fn": "CorrelationsTo",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+1,
+0.993401477965665,
+0.9970697069768161,
+0.9955701942203087,
+0.997335923746894,
+0.997528818438543,
+0.992049927108322,
+0.9989844970056524,
+0.9944091145271491,
+0.9970482278853273
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.9801331647870809,
+0.9984796621210749,
+0.9849232526243291,
+0.9925422934080195,
+0.9942941453643442,
+0.9940801640528099,
+0.9932010768689972,
+0.996927752354372,
+0.995264677173383
+]
+}
+},
+{
+"id": "FindApexes | base4 peak-2 n12 k10 r117 | 589",
+"fn": "FindApexes",
+"grade": "DIFF: other value",
+"original": {
+"ok": [
+9,
+5
+]
+},
+"rebuilt": {
+"ok": [
+10,
+6
+]
+}
+},
+{
+"id": "CorrelationsTo | base6 peak2 n25 k10 r119 | 597",
+"fn": "CorrelationsTo",
+"grade": "value: within 0.1 %",
+"original": {
+"ok": [
+1,
+0.9983217155837117,
+0.9970891084324893,
+0.9941425158452333,
+0.991227918190081,
+0.9985301033554985,
+0.9983894792460657,
+0.9965644673010443,
+0.9959549185487278,
+0.9984115560267061
+]
+},
+"rebuilt": {
+"ok": [
+1.0,
+0.998321596503864,
+0.9970884249050768,
+0.9941400561239038,
+0.9912312497454175,
+0.9985299971830156,
+0.9983892629745127,
+0.9965653043565983,
+0.9959548244566196,
+0.9984114858137645
+]
+}
+}
+]

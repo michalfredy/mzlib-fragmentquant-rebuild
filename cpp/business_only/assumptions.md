@@ -1,0 +1,33 @@
+# Assumptions
+
+- A-01 · API-001/BL-005, API-008/PeakBounds · the "discrimination factor" between a time point and the running valley is never given as a formula · taken as (current − valley) / current, i.e. "relative to the time point's own strength" as API-001 step 3 words it, compared with the 0.6 threshold · medium
+- A-02 · API-001/BL-005 · the second check "against the point one scan beyond the valley in the walk direction" · recomputed as (current − intensity at valley+dir) / current; when that scan lies outside the trace the check passes (the scan is missing from the chromatogram) · medium
+- A-03 · API-001/BL-005 · the running valley is updated with every visited point before the factor is computed, so the point that becomes the valley scores a factor of 0 · medium
+- A-04 · API-008/BL-019 · a boundary valley that lands on the apex itself · start is taken as valley+1 and end as valley−1 with no further clamping · medium
+- A-05 · API-008 · traces are treated as dense (one scan per index), so a peak's list position equals its scan number; the sparse-chromatogram case of API-001 is not reachable through this interface · high
+- A-06 · BL-014 · "spread is not more than 1e-20 of its sum of squares" · spread = sum of squared deviations from the mean, sum of squares = sum of the raw squared values; the trace is flat when spread <= 1e-20 * sumOfSquares (NaN counts as flat) · medium
+- A-07 · BL-013 · clipping also covers a correlation of exactly 0 and any non-finite result; a positive finite correlation is returned unclamped (not capped at 1) · high
+- A-08 · API-003/API-004/API-005/API-006/API-007 · behaviour when the fragment trace list is empty · refused (the original would fault on the first trace when it reads the scan count) · medium
+- A-09 · BL-011/BestFragment · no documented validation; lengths and the scan range are not checked, but an index outside a trace is refused rather than read out of bounds · medium
+- A-10 · API-006 · the precomputed-scores overload of FindApexes · validates halfWidth >= 0 and maxCount >= 1 the same way the trace overload does, and returns an empty list when no scan qualifies · medium
+- A-11 · API-006/BL-018 · "within the half-width" for the local-maximum test · inclusive window [index−halfWidth, index+halfWidth] clamped to the trace; a later scan scoring the same is allowed, an earlier one is not · high
+- A-12 · API-006/BL-018 · dropping candidates "within the half-width of one already kept" · kept candidate dropped when |candidate − kept| <= halfWidth, walking the best-first order and stopping at maxCount · high
+- A-13 · BL-020/TopIndices · ordering of NaN values · .NET Double.CompareTo semantics (NaN sorts below every number), ties always to the lower index, result always in ascending index order · low
+- A-14 · BL-015/Score · a trace whose range maximum is 0 is scaled by 0.0, giving NaN values that make every correlation non-finite and hence 0 · medium
+- A-15 · BL-015/Score · the co-elution window used per scan in ApexScores · [scan−halfWidth, scan+halfWidth] clamped to [0, scans−1]; windows shorter than three scans score 0 · high
+- A-16 · BL-016/ApexScores · the summation order and the multiplicative form cosine * coelution * ln(1 + signal) · implemented literally, with silent scans (summed signal <= 0) left at 0 · high
+- A-17 · API-010/BL-022 · the apex used for the interfered fragment's local ratio · the most intense raw scan of the best fragment within the bounds (not the smoothed profile) · medium
+- A-18 · API-010/BL-022 · the interfered fragment's local minimum ratio · starts from the weighted ratio and is only lowered (min(ratio, trace[s]/best[s])) over the apex window, as BP-001 states · medium
+- A-19 · API-010/BL-022 · the guard on the local ratio · only scans where the smoothed reference is positive are used, while the divisor is the best fragment's raw trace · medium
+- A-20 · API-010/BL-022 · "best fragment is silent" test · bestWeight <= 0 (NaN weights are not silent and carry on to the correction path) · medium
+- A-21 · API-010/BL-022 · the interference ceiling is applied to every scan of the trace (not just the bounds) before the area is integrated, and Math.Min/Math.Max propagate NaN as .NET does · high
+- A-22 · API-010 · validation order · empty trace set, then unequal lengths, then negative half-width, then bounds; a one-scan range yields NaN for every fragment after those checks · high
+- A-23 · API-012 · a fragment index repeated in `selected` · summed once per occurrence (no de-duplication) · medium
+- A-24 · API-012/BL-033 · only the selected fragments' areas are checked for negativity, and only after a NaN area is skipped · medium
+- A-25 · API-012/API-013/SCH-001 · the Kind strings · "Value", "BelowFloor", "NotLooked" from the schema's enumeration names rather than the prose "value / below floor / not looked at" · high
+- A-26 · API-013 · a negative area is refused only after the NaN check, so NaN is "not looked at" but a negative or infinite-in-magnitude area below 0 is refused · high
+- A-27 · BL-034 · floor validity · finite and >= 0, checked before anything else in both Quantify overloads · high
+- A-28 · BL-009/Smooth · traces of length 0 and 1 · empty stays empty, a single point is returned unchanged; a two-point trace applies the end formula at both ends · high
+- A-29 · BL-010/SavitzkyGolay9 · the clamp to 0 · applied only to the smoothed interior points; the first four and last four points are returned untouched (also when the trace is shorter than 9) · high
+- A-30 · BL-021/Area · the baseline · the lesser of the two end intensities, subtracted once per integration step (so it is effectively multiplied by the width) · high
+- A-31 · BL-023/API-011 · a run naming a different number of fragments · refused before the count is validated, and NaN correlations are summed as nothing (an infinite correlation is summed as-is) · high
